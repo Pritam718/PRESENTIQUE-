@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { ToastBanner } from './components/common/ToastBanner';
 import { WelcomeOfferModal } from './components/common/WelcomeOfferModal';
+import { WhatsAppWidget } from './components/common/WhatsAppWidget';
 import { Footer } from './components/layout/Footer';
 import { Header } from './components/layout/Header';
 import { MobileBottomNav } from './components/layout/MobileBottomNav';
@@ -64,6 +65,7 @@ export function App() {
           <MobileBottomNav />
           <CartDrawer />
           <WelcomeOfferModal />
+          <WhatsAppWidget />
           <ToastBanner />
         </div>
       </StoreProvider>
