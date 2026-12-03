@@ -5,7 +5,7 @@ import { BUSINESS_INFO } from '../../data/content';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-[#2B1B17] text-[#FFF8F4] pb-20 lg:pb-0">
+    <footer className="bg-[#2B1B17] text-[#FFF8F4] pb-20 lg:pb-0 print:hidden">
       {/* Emotional & Service Promise Strip */}
       <div className="border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 sm:grid-cols-3 gap-6">

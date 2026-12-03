@@ -13,7 +13,7 @@ export const MobileBottomNav: React.FC = () => {
 
   return (
     <nav
-      className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#FFFCFA]/95 backdrop-blur-md border-t border-[#2B1B17]/12 shadow-[0_-6px_20px_rgba(11,34,64,0.06)] px-2 py-1"
+      className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#FFFCFA]/95 backdrop-blur-md border-t border-[#2B1B17]/12 shadow-[0_-6px_20px_rgba(11,34,64,0.06)] px-2 py-1 print:hidden"
       aria-label="Mobile bottom navigation"
     >
       <div className="grid grid-cols-5 items-center max-w-md mx-auto">

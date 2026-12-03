@@ -37,7 +37,7 @@ export const Header: React.FC = () => {
   return (
     <>
       {/* Top Announcement Marquee / Bar */}
-      <div className="bg-[#2B1B17] text-[#FFF8F4] text-xs py-2 px-3 sm:px-4 overflow-hidden">
+      <div className="bg-[#2B1B17] text-[#FFF8F4] text-xs py-2 px-3 sm:px-4 overflow-hidden print:hidden">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 min-w-0">
           <button
             type="button"
@@ -61,7 +61,7 @@ export const Header: React.FC = () => {
       </div>
 
       {/* Main Sticky Navigation */}
-      <header className="sticky top-0 z-40 bg-[#FFFCFA]/95 backdrop-blur-md border-b border-[#2B1B17]/10 shadow-xs overflow-x-clip">
+      <header className="sticky top-0 z-40 bg-[#FFFCFA]/95 backdrop-blur-md border-b border-[#2B1B17]/10 shadow-xs overflow-x-clip print:hidden">
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2">
           {/* Mobile Menu Trigger + Brand */}
           <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0">
