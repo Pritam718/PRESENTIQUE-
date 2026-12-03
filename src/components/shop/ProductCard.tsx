@@ -13,7 +13,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const { addToCart, toggleWishlist, isWishlisted } = useStore();
   const saved = isWishlisted(product.id);
   const pct = discountPercent(product.price, product.mrp);
-  const defaultVariant = product.variants[0];
+  const defaultVariant =
+    product.variants.find((v) => v.price === product.price) ?? product.variants[0];
 
   return (
     <article className="group bg-white rounded-2xl border border-[#0B2240]/10 overflow-hidden shadow-2xs hover:shadow-xl hover:border-[#C99E48]/50 transition-all duration-300 flex flex-col">
@@ -78,7 +79,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         </div>
 
         <Link to={`/product/${product.slug}`} className="block">
-          <h3 className="font-display text-xl font-bold text-[#0B2240] group-hover:text-[#5B1424] transition-colors leading-snug line-clamp-1">
+          <h3 className="font-display text-xl font-bold text-[#0B2240] group-hover:text-[#5B1424] transition-colors leading-snug line-clamp-2">
             {product.name}
           </h3>
         </Link>

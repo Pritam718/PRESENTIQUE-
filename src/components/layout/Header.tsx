@@ -37,12 +37,12 @@ export const Header: React.FC = () => {
   return (
     <>
       {/* Top Announcement Marquee / Bar */}
-      <div className="bg-[#0B2240] text-[#FAF6F0] text-xs py-2 px-4">
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-          <p className="truncate flex items-center gap-2">
+      <div className="bg-[#0B2240] text-[#FAF6F0] text-xs py-2 px-3 sm:px-4 overflow-hidden">
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 min-w-0">
+          <p className="truncate flex items-center gap-1.5 min-w-0">
             <Sparkles className="w-3.5 h-3.5 text-[#E2C27D] shrink-0" />
-            <span>
-              Thoughtful Personalized Gifts crafted in Delhi • Use{' '}
+            <span className="truncate">
+              Crafted in Delhi • Code{' '}
               <strong className="text-[#E2C27D] tracking-wider">PRESENT10</strong> for 10% off
             </span>
           </p>
@@ -57,30 +57,30 @@ export const Header: React.FC = () => {
       </div>
 
       {/* Main Sticky Navigation */}
-      <header className="sticky top-0 z-40 bg-[#FFFDF9]/95 backdrop-blur-md border-b border-[#0B2240]/10 shadow-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-3">
+      <header className="sticky top-0 z-40 bg-[#FFFDF9]/95 backdrop-blur-md border-b border-[#0B2240]/10 shadow-xs overflow-x-clip">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2">
           {/* Mobile Menu Trigger + Brand */}
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
-              className="lg:hidden p-2 -ml-2 rounded-xl text-[#0B2240] hover:bg-[#F3ECE2] transition-colors"
+              className="lg:hidden p-1.5 -ml-1 rounded-xl text-[#0B2240] hover:bg-[#F3ECE2] transition-colors shrink-0"
               aria-label="Open navigation menu"
             >
               <Menu className="w-5 h-5" />
             </button>
 
-            <Link to="/" className="flex items-center gap-2.5 group shrink-0">
-              <div className="w-10 h-10 md:w-11 md:h-11 rounded-xl overflow-hidden border border-[#C99E48]/40 bg-white shadow-xs shrink-0">
+            <Link to="/" className="flex items-center gap-2 group min-w-0">
+              <div className="w-8 h-8 sm:w-10 sm:h-10 md:w-11 md:h-11 rounded-xl overflow-hidden border border-[#C99E48]/40 bg-white shadow-xs shrink-0">
                 <img
                   src="/images/presentique-logo.jpg"
                   alt="PRESENTIQUE Logo"
                   className="w-full h-full object-contain p-0.5 group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
-              <div className="leading-tight">
-                <span className="font-display text-xl md:text-2xl font-bold tracking-wide text-[#0B2240] block">
-                  PRESENTIQUE<sup className="text-[10px] font-sans ml-0.5">™</sup>
+              <div className="leading-tight truncate">
+                <span className="font-display text-lg sm:text-xl md:text-2xl font-bold tracking-wide text-[#0B2240] block truncate">
+                  PRESENTIQUE<sup className="text-[9px] font-sans ml-0.5">™</sup>
                 </span>
                 <span className="hidden sm:block text-[10px] tracking-[0.2em] uppercase text-[#5B1424] font-semibold">
                   Gifts • Prints • More
@@ -90,7 +90,7 @@ export const Header: React.FC = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-7" aria-label="Main navigation">
+          <nav className="hidden lg:flex items-center gap-5 xl:gap-7 whitespace-nowrap" aria-label="Main navigation">
             <NavLink to="/shop" className={navLinkClass}>
               Shop All
             </NavLink>
@@ -100,14 +100,14 @@ export const Header: React.FC = () => {
             <NavLink
               to="/custom-solutions"
               className={({ isActive }) =>
-                `inline-flex items-center gap-1.5 text-sm font-medium px-3 py-1.5 rounded-full border transition-all ${
+                `inline-flex items-center gap-1.5 text-sm font-medium px-3 py-1.5 rounded-full border whitespace-nowrap transition-all ${
                   isActive
                     ? 'bg-[#5B1424] text-white border-[#5B1424]'
                     : 'border-[#C99E48]/60 bg-[#FAF6F0] text-[#0B2240] hover:border-[#5B1424] hover:text-[#5B1424]'
                 }`
               }
             >
-              <Gift className="w-3.5 h-3.5 text-[#C99E48]" />
+              <Gift className="w-3.5 h-3.5 text-[#C99E48] shrink-0" />
               Custom Solutions
             </NavLink>
             <NavLink to="/about" className={navLinkClass}>
@@ -119,18 +119,18 @@ export const Header: React.FC = () => {
           </nav>
 
           {/* Desktop Search + Actions */}
-          <div className="flex items-center gap-1.5 sm:gap-2.5">
+          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
             <form
               onSubmit={handleSearchSubmit}
-              className="hidden md:flex items-center bg-[#F3ECE2]/80 border border-[#0B2240]/12 rounded-full px-3.5 py-1.5 w-56 xl:w-64 focus-within:border-[#C99E48] focus-within:bg-white transition-all"
+              className="hidden md:flex items-center bg-[#F3ECE2]/80 border border-[#0B2240]/12 rounded-full px-3 py-1.5 w-44 xl:w-60 focus-within:border-[#C99E48] focus-within:bg-white transition-all"
             >
               <Search className="w-4 h-4 text-[#57534E] shrink-0" />
               <input
                 type="search"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search frames, hampers..."
-                className="bg-transparent border-none outline-none text-sm px-2.5 w-full text-[#1C1917] placeholder:text-[#57534E]/75"
+                placeholder="Search gifts..."
+                className="bg-transparent border-none outline-none text-sm px-2 w-full text-[#1C1917] placeholder:text-[#57534E]/75"
                 aria-label="Search gifts"
               />
             </form>
@@ -138,7 +138,7 @@ export const Header: React.FC = () => {
             <button
               type="button"
               onClick={() => setMobileSearchOpen((v) => !v)}
-              className="md:hidden p-2 rounded-full text-[#0B2240] hover:bg-[#F3ECE2] transition-colors"
+              className="md:hidden p-1.5 rounded-full text-[#0B2240] hover:bg-[#F3ECE2] transition-colors"
               aria-label="Search gifts"
             >
               <Search className="w-5 h-5" />
@@ -146,12 +146,12 @@ export const Header: React.FC = () => {
 
             <Link
               to="/wishlist"
-              className="relative p-2 rounded-full text-[#0B2240] hover:bg-[#F3ECE2] transition-colors"
+              className="relative p-1.5 sm:p-2 rounded-full text-[#0B2240] hover:bg-[#F3ECE2] transition-colors"
               aria-label="Wishlist"
             >
               <Heart className="w-5 h-5" />
               {wishlist.length > 0 && (
-                <span className="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#5B1424] text-white text-[10px] font-bold flex items-center justify-center">
+                <span className="absolute -top-0.5 -right-0.5 min-w-[16px] h-[16px] px-1 rounded-full bg-[#5B1424] text-white text-[10px] font-bold flex items-center justify-center">
                   {wishlist.length}
                 </span>
               )}
@@ -160,10 +160,10 @@ export const Header: React.FC = () => {
             <button
               type="button"
               onClick={openCart}
-              className="relative flex items-center gap-2 px-3 py-2 rounded-full bg-[#0B2240] text-[#FAF6F0] hover:bg-[#15345C] transition-colors shadow-xs"
+              className="relative flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-full bg-[#0B2240] text-[#FAF6F0] hover:bg-[#15345C] transition-colors shadow-xs cursor-pointer"
               aria-label="Open gift bag"
             >
-              <ShoppingBag className="w-4 h-4 text-[#E2C27D]" />
+              <ShoppingBag className="w-4 h-4 text-[#E2C27D] shrink-0" />
               <span className="hidden sm:inline text-xs font-semibold tracking-wide">Bag</span>
               <span className="min-w-[18px] h-[18px] px-1 rounded-full bg-[#C99E48] text-[#0B2240] text-[11px] font-bold flex items-center justify-center">
                 {cartCount}

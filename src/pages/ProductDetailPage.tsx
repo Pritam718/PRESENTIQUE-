@@ -28,7 +28,9 @@ export const ProductDetailPage: React.FC = () => {
   const { addToCart, toggleWishlist, isWishlisted, reviews, addReview } = useStore();
 
   const [activeImageIdx, setActiveImageIdx] = useState(0);
-  const [selectedVariantId, setSelectedVariantId] = useState(product?.variants[0].id ?? '');
+  const [selectedVariantId, setSelectedVariantId] = useState(
+    (product?.variants.find((v) => v.price === product.price) ?? product?.variants[0])?.id ?? ''
+  );
   const [quantity, setQuantity] = useState(1);
 
   // Personalization state

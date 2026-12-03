@@ -32,7 +32,7 @@ export function App() {
     <BrowserRouter>
       <StoreProvider>
         <ScrollToTop />
-        <div className="min-h-screen flex flex-col bg-[#FAF6F0] text-[#1C1917]">
+        <div className="min-h-screen flex flex-col bg-[#FAF6F0] text-[#1C1917] overflow-x-clip">
           <Header />
           <main className="flex-1">
             <Routes>

@@ -3,8 +3,8 @@ import { CheckCircle2, Info } from 'lucide-react';
 import { useStore } from '../../context/StoreContext';
 
 export const ToastBanner: React.FC = () => {
-  const { toast } = useStore();
-  if (!toast) return null;
+  const { toast, isCartOpen } = useStore();
+  if (!toast || isCartOpen) return null;
 
   return (
     <div className="fixed bottom-20 lg:bottom-6 right-4 sm:right-6 z-50 animate-fade-up pointer-events-none">

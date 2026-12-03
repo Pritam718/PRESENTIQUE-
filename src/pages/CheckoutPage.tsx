@@ -176,7 +176,9 @@ export const CheckoutPage: React.FC = () => {
                 <input
                   type="tel"
                   required
-                  pattern="[0-9+\s-]{10,15}"
+                  minLength={10}
+                  maxLength={16}
+                  inputMode="tel"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+91 98XXXXXXXX"
