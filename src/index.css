@@ -30,10 +30,10 @@
   }
 }
 
-/* Custom subtle scrollbars & animations */
+/* Luxury Animations & Micro-Interactions */
 @keyframes floatSlow {
   0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-6px); }
+  50% { transform: translateY(-7px); }
 }
 
 @keyframes marqueeScroll {
@@ -44,7 +44,7 @@
 @keyframes fadeSlideUp {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
@@ -52,14 +52,44 @@
   }
 }
 
+@keyframes popScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes kenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate3d(-1%, -1%, 0);
+  }
+}
+
+@keyframes progressFill {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+
+@keyframes shimmerSweep {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
 .animate-float-slow {
-  animation: floatSlow 6s ease-in-out infinite;
+  animation: floatSlow 5.5s ease-in-out infinite;
 }
 
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marqueeScroll 32s linear infinite;
+  animation: marqueeScroll 36s linear infinite;
 }
 
 .animate-marquee:hover {
@@ -67,7 +97,25 @@
 }
 
 .animate-fade-up {
-  animation: fadeSlideUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pop-in {
+  animation: popScaleIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-ken-burns {
+  animation: kenBurns 4.5s ease-out forwards;
+}
+
+.animate-progress-35 {
+  animation: progressFill 3.5s linear forwards;
+}
+
+.btn-gold-shimmer {
+  background: linear-gradient(110deg, #C99E48 0%, #E7CA88 45%, #C99E48 70%, #B88B36 100%);
+  background-size: 200% auto;
+  animation: shimmerSweep 4.5s linear infinite;
 }
 
 .no-scrollbar::-webkit-scrollbar {

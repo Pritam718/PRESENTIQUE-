@@ -17,7 +17,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
     product.variants.find((v) => v.price === product.price) ?? product.variants[0];
 
   return (
-    <article className="group bg-white rounded-2xl border border-[#0B2240]/10 overflow-hidden shadow-2xs hover:shadow-xl hover:border-[#C99E48]/50 transition-all duration-300 flex flex-col">
+    <article className="group bg-white rounded-2xl border border-[#0B2240]/10 overflow-hidden shadow-2xs hover:-translate-y-1.5 hover:shadow-2xl hover:border-[#C99E48]/70 transition-all duration-300 flex flex-col">
       {/* Real Photograph Container */}
       <div className="relative aspect-[4/3] overflow-hidden bg-[#F3ECE2]">
         <Link to={`/shop/${product.slug}`} className="block w-full h-full">

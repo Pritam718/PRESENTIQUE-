@@ -13,7 +13,7 @@ import { useStore } from '../../context/StoreContext';
 import { CATEGORY_ITEMS } from '../../data/content';
 
 export const Header: React.FC = () => {
-  const { cartCount, wishlist, openCart } = useStore();
+  const { cartCount, wishlist, openCart, openWelcome } = useStore();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
@@ -39,13 +39,17 @@ export const Header: React.FC = () => {
       {/* Top Announcement Marquee / Bar */}
       <div className="bg-[#0B2240] text-[#FAF6F0] text-xs py-2 px-3 sm:px-4 overflow-hidden">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 min-w-0">
-          <p className="truncate flex items-center gap-1.5 min-w-0">
+          <button
+            type="button"
+            onClick={openWelcome}
+            className="truncate flex items-center gap-1.5 min-w-0 text-left hover:text-[#E2C27D] transition-colors cursor-pointer"
+          >
             <Sparkles className="w-3.5 h-3.5 text-[#E2C27D] shrink-0" />
             <span className="truncate">
               Crafted in Delhi • Code{' '}
               <strong className="text-[#E2C27D] tracking-wider">PRESENT10</strong> for 10% off
             </span>
-          </p>
+          </button>
           <div className="hidden md:flex items-center gap-4 shrink-0 text-[#FAF6F0]/85">
             <span>Free Delivery above ₹1,499</span>
             <span className="text-[#C99E48]">•</span>

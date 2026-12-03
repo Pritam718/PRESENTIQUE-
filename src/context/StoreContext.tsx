@@ -23,6 +23,7 @@ interface StoreContextValue {
   orders: OrderRecord[];
   inquiries: CustomSolutionInquiry[];
   isCartOpen: boolean;
+  isWelcomeOpen: boolean;
   promoCode: string;
   toast: ToastState | null;
   cartCount: number;
@@ -31,6 +32,8 @@ interface StoreContextValue {
   discountAmount: number;
   openCart: () => void;
   closeCart: () => void;
+  openWelcome: () => void;
+  closeWelcome: () => void;
   addToCart: (
     product: Product,
     variantLabel: string,
@@ -87,6 +90,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   );
   const [promoCode, setPromoCode] = useState<string>(() => loadJSON(STORAGE_KEYS.promo, ''));
   const [isCartOpen, setIsCartOpen] = useState(false);
+  const [isWelcomeOpen, setIsWelcomeOpen] = useState(true);
   const [toast, setToast] = useState<ToastState | null>(null);
 
   useEffect(() => {
@@ -292,6 +296,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         orders,
         inquiries,
         isCartOpen,
+        isWelcomeOpen,
         promoCode,
         toast,
         cartCount,
@@ -300,6 +305,8 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         discountAmount,
         openCart: () => setIsCartOpen(true),
         closeCart: () => setIsCartOpen(false),
+        openWelcome: () => setIsWelcomeOpen(true),
+        closeWelcome: () => setIsWelcomeOpen(false),
         addToCart,
         updateCartQuantity,
         removeFromCart,
