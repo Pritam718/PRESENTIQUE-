@@ -24,54 +24,54 @@ export const ContactPage: React.FC = () => {
         <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
           Get in Touch
         </p>
-        <h1 className="font-display text-4xl sm:text-5xl font-bold text-[#0B2240] mt-1">
+        <h1 className="font-display text-4xl sm:text-5xl font-bold text-[#2B1B17] mt-1">
           We Would Love to Hear From You
         </h1>
-        <p className="text-sm sm:text-base text-[#57534E] mt-2">
+        <p className="text-sm sm:text-base text-[#6B534B] mt-2">
           Questions about photo resolution, urgent Delhi NCR dispatch, or custom gifting? Reach our studio directly.
         </p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         <div className="lg:col-span-5 space-y-4">
-          <div className="p-6 rounded-3xl bg-[#0B2240] text-[#FAF6F0] space-y-5">
+          <div className="p-6 rounded-3xl bg-[#2B1B17] text-[#FFF8F4] space-y-5">
             <h2 className="font-display text-2xl font-bold text-white">PRESENTIQUE Studio</h2>
             <div className="space-y-4 text-sm">
               <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-[#E2C27D] shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#F0CFC0] shrink-0 mt-0.5" />
                 <div>
                   <p className="font-semibold text-white">Address</p>
-                  <p className="text-[#FAF6F0]/80">{BUSINESS_INFO.address}</p>
+                  <p className="text-[#FFF8F4]/80">{BUSINESS_INFO.address}</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-[#E2C27D] shrink-0 mt-0.5" />
+                <Mail className="w-5 h-5 text-[#F0CFC0] shrink-0 mt-0.5" />
                 <div>
                   <p className="font-semibold text-white">Email</p>
                   <a
                     href={`mailto:${BUSINESS_INFO.email}`}
-                    className="text-[#E2C27D] hover:underline"
+                    className="text-[#F0CFC0] hover:underline"
                   >
                     {BUSINESS_INFO.email}
                   </a>
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <Clock className="w-5 h-5 text-[#E2C27D] shrink-0 mt-0.5" />
+                <Clock className="w-5 h-5 text-[#F0CFC0] shrink-0 mt-0.5" />
                 <div>
                   <p className="font-semibold text-white">Studio Hours</p>
-                  <p className="text-[#FAF6F0]/80">{BUSINESS_INFO.hours}</p>
+                  <p className="text-[#FFF8F4]/80">{BUSINESS_INFO.hours}</p>
                 </div>
               </div>
             </div>
 
             <div className="pt-4 border-t border-white/15">
-              <p className="text-xs text-[#FAF6F0]/80 mb-3">
+              <p className="text-xs text-[#FFF8F4]/80 mb-3">
                 Looking for a custom hamper or corporate bulk quotation?
               </p>
               <Link
                 to="/custom-solutions"
-                className="inline-block px-5 py-2.5 rounded-full bg-[#C99E48] text-[#0B2240] text-xs font-bold hover:bg-[#E2C27D]"
+                className="inline-block px-5 py-2.5 rounded-full bg-[#D49B7E] text-[#2B1B17] text-xs font-bold hover:bg-[#F0CFC0]"
               >
                 Open Custom Solutions Studio →
               </Link>
@@ -81,12 +81,12 @@ export const ContactPage: React.FC = () => {
 
         <div className="lg:col-span-7">
           {sent ? (
-            <div className="p-8 rounded-3xl bg-white border border-[#C99E48] text-center space-y-4">
+            <div className="p-8 rounded-3xl bg-white border border-[#D49B7E] text-center space-y-4">
               <CheckCircle2 className="w-12 h-12 text-emerald-700 mx-auto" />
-              <h2 className="font-display text-3xl font-bold text-[#0B2240]">
+              <h2 className="font-display text-3xl font-bold text-[#2B1B17]">
                 Thank You, {name}!
               </h2>
-              <p className="text-sm text-[#57534E]">
+              <p className="text-sm text-[#6B534B]">
                 Your inquiry has been logged. For urgent attachments, feel free to email{' '}
                 <strong>{BUSINESS_INFO.email}</strong> directly.
               </p>
@@ -99,7 +99,7 @@ export const ContactPage: React.FC = () => {
                   setSubject('');
                   setMessage('');
                 }}
-                className="px-6 py-2.5 rounded-full bg-[#0B2240] text-white text-xs font-semibold cursor-pointer"
+                className="px-6 py-2.5 rounded-full bg-[#2B1B17] text-white text-xs font-semibold cursor-pointer"
               >
                 Send Another Message
               </button>
@@ -107,9 +107,9 @@ export const ContactPage: React.FC = () => {
           ) : (
             <form
               onSubmit={handleSubmit}
-              className="p-6 sm:p-8 rounded-3xl bg-white border border-[#0B2240]/10 shadow-sm space-y-4"
+              className="p-6 sm:p-8 rounded-3xl bg-white border border-[#2B1B17]/10 shadow-sm space-y-4"
             >
-              <h2 className="font-display text-2xl font-bold text-[#0B2240]">Send a Message</h2>
+              <h2 className="font-display text-2xl font-bold text-[#2B1B17]">Send a Message</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <input
                   type="text"
@@ -117,7 +117,7 @@ export const ContactPage: React.FC = () => {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Your Name *"
-                  className="px-4 py-3 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-3 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
                 <input
                   type="email"
@@ -125,7 +125,7 @@ export const ContactPage: React.FC = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Your Email *"
-                  className="px-4 py-3 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-3 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
               </div>
               <input
@@ -134,7 +134,7 @@ export const ContactPage: React.FC = () => {
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
                 placeholder="Subject (e.g. Order Inquiry / Custom Gift Question) *"
-                className="w-full px-4 py-3 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                className="w-full px-4 py-3 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
               />
               <textarea
                 rows={5}
@@ -142,13 +142,13 @@ export const ContactPage: React.FC = () => {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="Write your message here..."
-                className="w-full px-4 py-3 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                className="w-full px-4 py-3 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
               />
               <button
                 type="submit"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#0B2240] text-white text-sm font-semibold hover:bg-[#15345C] cursor-pointer"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#2B1B17] text-white text-sm font-semibold hover:bg-[#442A24] cursor-pointer"
               >
-                <Send className="w-4 h-4 text-[#E2C27D]" /> Send Message
+                <Send className="w-4 h-4 text-[#F0CFC0]" /> Send Message
               </button>
             </form>
           )}

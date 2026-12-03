@@ -76,16 +76,16 @@ export const CustomSolutionsPage: React.FC = () => {
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#5B1424]/10 text-[#5B1424] text-xs font-semibold">
           <Sparkles className="w-3.5 h-3.5" /> Bespoke &amp; Bulk Customization Studio
         </div>
-        <h1 className="font-display text-3xl sm:text-5xl font-bold text-[#0B2240] mt-3 leading-tight">
+        <h1 className="font-display text-3xl sm:text-5xl font-bold text-[#2B1B17] mt-3 leading-tight">
           Tell Us What You Imagine — We Will Craft It.
         </h1>
-        <p className="text-sm sm:text-base text-[#57534E] mt-3 leading-relaxed">
+        <p className="text-sm sm:text-base text-[#6B534B] mt-3 leading-relaxed">
           From one-of-a-kind anniversary hampers with handpicked keepsakes to 500+ logo-engraved corporate welcome kits, configure your requirements below and our Delhi studio team will share a custom mockup &amp; quote.
         </p>
       </div>
 
       {submittedRecord ? (
-        <div className="max-w-2xl mx-auto p-8 rounded-3xl bg-white border border-[#C99E48] shadow-xl space-y-5 animate-fade-up">
+        <div className="max-w-2xl mx-auto p-8 rounded-3xl bg-white border border-[#D49B7E] shadow-xl space-y-5 animate-fade-up">
           <div className="w-14 h-14 rounded-2xl bg-emerald-50 flex items-center justify-center">
             <CheckCircle2 className="w-8 h-8 text-emerald-700" />
           </div>
@@ -93,16 +93,16 @@ export const CustomSolutionsPage: React.FC = () => {
             <span className="text-xs font-bold uppercase tracking-wider text-[#5B1424]">
               Ticket {submittedRecord.ticketId} Created
             </span>
-            <h2 className="font-display text-3xl font-bold text-[#0B2240] mt-1">
+            <h2 className="font-display text-3xl font-bold text-[#2B1B17] mt-1">
               We Received Your Custom Gift Brief!
             </h2>
-            <p className="text-sm text-[#57534E] mt-2">
+            <p className="text-sm text-[#6B534B] mt-2">
               Thank you, <strong>{submittedRecord.contactName}</strong>. A confirmation brief has been saved locally for testing, and you can email it directly to{' '}
-              <span className="font-semibold text-[#0B2240]">{BUSINESS_INFO.email}</span> in one click.
+              <span className="font-semibold text-[#2B1B17]">{BUSINESS_INFO.email}</span> in one click.
             </p>
           </div>
 
-          <div className="p-4 rounded-2xl bg-[#FAF6F0] border border-[#0B2240]/10 text-xs space-y-1.5 text-[#1C1917]">
+          <div className="p-4 rounded-2xl bg-[#FFF8F4] border border-[#2B1B17]/10 text-xs space-y-1.5 text-[#2B1B17]">
             <p>
               <strong>Solution Type:</strong> {submittedRecord.solutionType}
             </p>
@@ -129,9 +129,9 @@ export const CustomSolutionsPage: React.FC = () => {
               href={`mailto:${BUSINESS_INFO.email}?subject=${encodeURIComponent(
                 `Custom Gift Inquiry ${submittedRecord.ticketId}`
               )}&body=${encodeURIComponent(buildBriefText(submittedRecord))}`}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#0B2240] text-white text-xs font-semibold"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#2B1B17] text-white text-xs font-semibold"
             >
-              <Mail className="w-4 h-4 text-[#E2C27D]" /> Send Brief via Email
+              <Mail className="w-4 h-4 text-[#F0CFC0]" /> Send Brief via Email
             </a>
             <button
               type="button"
@@ -139,7 +139,7 @@ export const CustomSolutionsPage: React.FC = () => {
                 navigator.clipboard?.writeText(buildBriefText(submittedRecord));
                 showToast('Inquiry summary copied to clipboard');
               }}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#0B2240]/20 text-xs font-semibold text-[#0B2240] cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#2B1B17]/20 text-xs font-semibold text-[#2B1B17] cursor-pointer"
             >
               <Copy className="w-4 h-4" /> Copy Brief Summary
             </button>
@@ -157,7 +157,7 @@ export const CustomSolutionsPage: React.FC = () => {
           {/* Interactive Form */}
           <form
             onSubmit={handleSubmit}
-            className="lg:col-span-8 bg-white rounded-3xl border border-[#0B2240]/10 p-6 sm:p-8 shadow-sm space-y-7"
+            className="lg:col-span-8 bg-white rounded-3xl border border-[#2B1B17]/10 p-6 sm:p-8 shadow-sm space-y-7"
           >
             {/* Step 1: Solution Mode */}
             <div>
@@ -193,13 +193,13 @@ export const CustomSolutionsPage: React.FC = () => {
                     }
                     className={`p-4 rounded-2xl border text-left transition-all cursor-pointer ${
                       solutionType === opt.id
-                        ? 'border-[#0B2240] bg-[#0B2240]/5 ring-1 ring-[#0B2240]'
-                        : 'border-[#0B2240]/12 hover:border-[#C99E48]'
+                        ? 'border-[#2B1B17] bg-[#2B1B17]/5 ring-1 ring-[#2B1B17]'
+                        : 'border-[#2B1B17]/12 hover:border-[#D49B7E]'
                     }`}
                   >
                     <opt.icon className="w-5 h-5 text-[#5B1424] mb-2" />
-                    <p className="text-sm font-bold text-[#0B2240]">{opt.title}</p>
-                    <p className="text-[11px] text-[#57534E] mt-0.5">{opt.desc}</p>
+                    <p className="text-sm font-bold text-[#2B1B17]">{opt.title}</p>
+                    <p className="text-[11px] text-[#6B534B] mt-0.5">{opt.desc}</p>
                   </button>
                 ))}
               </div>
@@ -208,13 +208,13 @@ export const CustomSolutionsPage: React.FC = () => {
             {/* Step 2: Occasion, Quantity, Budget */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div>
-                <label className="block text-xs font-semibold text-[#0B2240] mb-1.5">
+                <label className="block text-xs font-semibold text-[#2B1B17] mb-1.5">
                   Occasion
                 </label>
                 <select
                   value={occasion}
                   onChange={(e) => setOccasion(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm bg-[#FAF6F0]/60 outline-none"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm bg-[#FFF8F4]/60 outline-none"
                 >
                   <option>Anniversary / Personal Milestone</option>
                   <option>Birthday Surprise</option>
@@ -225,13 +225,13 @@ export const CustomSolutionsPage: React.FC = () => {
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold text-[#0B2240] mb-1.5">
+                <label className="block text-xs font-semibold text-[#2B1B17] mb-1.5">
                   Estimated Quantity
                 </label>
                 <select
                   value={quantityTier}
                   onChange={(e) => setQuantityTier(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm bg-[#FAF6F0]/60 outline-none"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm bg-[#FFF8F4]/60 outline-none"
                 >
                   <option>1–5 Bespoke Boxes</option>
                   <option>10–25 Sets</option>
@@ -241,13 +241,13 @@ export const CustomSolutionsPage: React.FC = () => {
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold text-[#0B2240] mb-1.5">
+                <label className="block text-xs font-semibold text-[#2B1B17] mb-1.5">
                   Target Budget per Gift
                 </label>
                 <select
                   value={budgetPerGift}
                   onChange={(e) => setBudgetPerGift(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm bg-[#FAF6F0]/60 outline-none"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm bg-[#FFF8F4]/60 outline-none"
                 >
                   <option>Under ₹500 per gift</option>
                   <option>₹500 – ₹1,500 per gift</option>
@@ -272,8 +272,8 @@ export const CustomSolutionsPage: React.FC = () => {
                       onClick={() => toggleCategory(cat.name)}
                       className={`px-3.5 py-2 rounded-full text-xs font-semibold border transition-all cursor-pointer ${
                         active
-                          ? 'bg-[#0B2240] text-white border-[#0B2240]'
-                          : 'bg-[#FAF6F0] text-[#0B2240] border-[#0B2240]/15 hover:border-[#C99E48]'
+                          ? 'bg-[#2B1B17] text-white border-[#2B1B17]'
+                          : 'bg-[#FFF8F4] text-[#2B1B17] border-[#2B1B17]/15 hover:border-[#D49B7E]'
                       }`}
                     >
                       {active ? '✓ ' : '+ '}
@@ -295,9 +295,9 @@ export const CustomSolutionsPage: React.FC = () => {
                 value={customNotes}
                 onChange={(e) => setCustomNotes(e.target.value)}
                 placeholder="Tell us about colors, names/logos to engrave, box theme, or specific items you'd like combined..."
-                className="w-full px-4 py-3 rounded-2xl border border-[#0B2240]/15 bg-[#FAF6F0]/50 text-sm outline-none focus:border-[#0B2240]"
+                className="w-full px-4 py-3 rounded-2xl border border-[#2B1B17]/15 bg-[#FFF8F4]/50 text-sm outline-none focus:border-[#2B1B17]"
               />
-              <label className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-dashed border-[#0B2240]/30 bg-[#FAF6F0] text-xs font-semibold text-[#0B2240] cursor-pointer hover:bg-[#F3ECE2]">
+              <label className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-dashed border-[#2B1B17]/30 bg-[#FFF8F4] text-xs font-semibold text-[#2B1B17] cursor-pointer hover:bg-[#F6EBE4]">
                 <Upload className="w-4 h-4 text-[#5B1424]" />
                 <span>
                   {referenceFileName
@@ -314,7 +314,7 @@ export const CustomSolutionsPage: React.FC = () => {
             </div>
 
             {/* Step 5: Contact Info */}
-            <div className="pt-4 border-t border-[#0B2240]/10 space-y-4">
+            <div className="pt-4 border-t border-[#2B1B17]/10 space-y-4">
               <p className="text-xs uppercase tracking-wider font-bold text-[#5B1424]">
                 4. Where should we send your design mockup &amp; quote?
               </p>
@@ -325,14 +325,14 @@ export const CustomSolutionsPage: React.FC = () => {
                   value={contactName}
                   onChange={(e) => setContactName(e.target.value)}
                   placeholder="Full Name *"
-                  className="px-4 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
                 <input
                   type="text"
                   value={companyName}
                   onChange={(e) => setCompanyName(e.target.value)}
                   placeholder="Company / Event Name (Optional)"
-                  className="px-4 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
                 <input
                   type="email"
@@ -340,7 +340,7 @@ export const CustomSolutionsPage: React.FC = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Email Address *"
-                  className="px-4 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
                 <input
                   type="tel"
@@ -348,7 +348,7 @@ export const CustomSolutionsPage: React.FC = () => {
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="Phone / WhatsApp Number *"
-                  className="px-4 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
                 <input
                   type="text"
@@ -356,19 +356,19 @@ export const CustomSolutionsPage: React.FC = () => {
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
                   placeholder="Delivery City *"
-                  className="px-4 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
                 <input
                   type="date"
                   value={targetDate}
                   onChange={(e) => setTargetDate(e.target.value)}
-                  className="px-4 py-2.5 rounded-xl border border-[#0B2240]/15 text-sm outline-none focus:border-[#0B2240]"
+                  className="px-4 py-2.5 rounded-xl border border-[#2B1B17]/15 text-sm outline-none focus:border-[#2B1B17]"
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#0B2240] text-white text-sm font-semibold hover:bg-[#15345C] shadow-md cursor-pointer transition-colors"
+                className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#2B1B17] text-white text-sm font-semibold hover:bg-[#442A24] shadow-md cursor-pointer transition-colors"
               >
                 Submit Custom Solution Request
               </button>
@@ -377,7 +377,7 @@ export const CustomSolutionsPage: React.FC = () => {
 
           {/* Right Live Preview & Real Showcase */}
           <aside className="lg:col-span-4 space-y-5">
-            <div className="rounded-3xl overflow-hidden bg-white border border-[#0B2240]/10 shadow-sm">
+            <div className="rounded-3xl overflow-hidden bg-white border border-[#2B1B17]/10 shadow-sm">
               <img
                 src={
                   solutionType === 'corporate-branding'
@@ -390,21 +390,21 @@ export const CustomSolutionsPage: React.FC = () => {
                 className="w-full aspect-[4/3] object-cover"
               />
               <div className="p-5 space-y-3">
-                <h3 className="font-display text-2xl font-bold text-[#0B2240]">
+                <h3 className="font-display text-2xl font-bold text-[#2B1B17]">
                   Your Live Brief Summary
                 </h3>
-                <div className="text-xs space-y-1.5 text-[#57534E]">
+                <div className="text-xs space-y-1.5 text-[#6B534B]">
                   <p>
-                    <strong className="text-[#0B2240]">Occasion:</strong> {occasion}
+                    <strong className="text-[#2B1B17]">Occasion:</strong> {occasion}
                   </p>
                   <p>
-                    <strong className="text-[#0B2240]">Volume:</strong> {quantityTier}
+                    <strong className="text-[#2B1B17]">Volume:</strong> {quantityTier}
                   </p>
                   <p>
-                    <strong className="text-[#0B2240]">Budget:</strong> {budgetPerGift}
+                    <strong className="text-[#2B1B17]">Budget:</strong> {budgetPerGift}
                   </p>
                   <p>
-                    <strong className="text-[#0B2240]">Selected Items:</strong>{' '}
+                    <strong className="text-[#2B1B17]">Selected Items:</strong>{' '}
                     {selectedCategories.length > 0
                       ? selectedCategories.join(', ')
                       : 'None selected yet'}
@@ -413,11 +413,11 @@ export const CustomSolutionsPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="p-5 rounded-2xl bg-[#0B2240] text-[#FAF6F0] space-y-2 text-xs">
+            <div className="p-5 rounded-2xl bg-[#2B1B17] text-[#FFF8F4] space-y-2 text-xs">
               <p className="font-display text-lg font-bold text-white">Direct Studio Desk</p>
-              <p className="text-[#FAF6F0]/80">{BUSINESS_INFO.address}</p>
-              <p className="text-[#E2C27D] font-semibold">{BUSINESS_INFO.email}</p>
-              <p className="text-[#FAF6F0]/70">{BUSINESS_INFO.hours}</p>
+              <p className="text-[#FFF8F4]/80">{BUSINESS_INFO.address}</p>
+              <p className="text-[#F0CFC0] font-semibold">{BUSINESS_INFO.email}</p>
+              <p className="text-[#FFF8F4]/70">{BUSINESS_INFO.hours}</p>
             </div>
           </aside>
         </div>

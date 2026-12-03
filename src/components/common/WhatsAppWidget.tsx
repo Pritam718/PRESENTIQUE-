@@ -118,7 +118,7 @@ export const WhatsAppWidget: React.FC = () => {
       {/* Interactive Dummy WhatsApp Chat Window */}
       {open && (
         <div
-          className="w-[calc(100vw-2rem)] sm:w-[360px] rounded-3xl overflow-hidden shadow-2xl border border-[#0B2240]/15 bg-[#ECE5DD] animate-pop-in"
+          className="w-[calc(100vw-2rem)] sm:w-[360px] rounded-3xl overflow-hidden shadow-2xl border border-[#2B1B17]/15 bg-[#ECE5DD] animate-pop-in"
           role="dialog"
           aria-label="PRESENTIQUE WhatsApp Concierge"
         >
@@ -136,7 +136,7 @@ export const WhatsAppWidget: React.FC = () => {
               <div className="min-w-0">
                 <p className="text-sm font-bold truncate flex items-center gap-1">
                   PRESENTIQUE Studio
-                  <Sparkles className="w-3.5 h-3.5 text-[#E2C27D] shrink-0" />
+                  <Sparkles className="w-3.5 h-3.5 text-[#F0CFC0] shrink-0" />
                 </p>
                 <p className="text-[11px] text-white/80 truncate">
                   Online • Demo Concierge Chat
@@ -159,7 +159,7 @@ export const WhatsAppWidget: React.FC = () => {
             className="h-72 overflow-y-auto p-3.5 space-y-2.5 bg-[#EFEAE2]"
           >
             <div className="text-center">
-              <span className="inline-block px-2.5 py-0.5 rounded-full bg-white/80 text-[10px] text-[#57534E] font-medium shadow-2xs">
+              <span className="inline-block px-2.5 py-0.5 rounded-full bg-white/80 text-[10px] text-[#6B534B] font-medium shadow-2xs">
                 Simulated WhatsApp Preview
               </span>
             </div>

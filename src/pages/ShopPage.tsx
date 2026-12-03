@@ -52,7 +52,7 @@ export const ShopPage: React.FC = () => {
   const FilterPanel = (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h2 className="font-display text-xl font-bold text-[#0B2240]">Refine Gifts</h2>
+        <h2 className="font-display text-xl font-bold text-[#2B1B17]">Refine Gifts</h2>
         <button
           type="button"
           onClick={clearAll}
@@ -64,7 +64,7 @@ export const ShopPage: React.FC = () => {
 
       {/* Category */}
       <div>
-        <p className="text-xs uppercase tracking-wider font-semibold text-[#57534E] mb-2.5">
+        <p className="text-xs uppercase tracking-wider font-semibold text-[#6B534B] mb-2.5">
           Category
         </p>
         <div className="space-y-1.5">
@@ -73,8 +73,8 @@ export const ShopPage: React.FC = () => {
             onClick={() => updateParam('category', 'all')}
             className={`w-full text-left px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
               selectedCategory === 'all'
-                ? 'bg-[#0B2240] text-white'
-                : 'hover:bg-[#F3ECE2] text-[#0B2240]'
+                ? 'bg-[#2B1B17] text-white'
+                : 'hover:bg-[#F6EBE4] text-[#2B1B17]'
             }`}
           >
             All Categories
@@ -86,8 +86,8 @@ export const ShopPage: React.FC = () => {
               onClick={() => updateParam('category', cat.id)}
               className={`w-full text-left px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
                 selectedCategory === cat.id
-                  ? 'bg-[#0B2240] text-white'
-                  : 'hover:bg-[#F3ECE2] text-[#0B2240]'
+                  ? 'bg-[#2B1B17] text-white'
+                  : 'hover:bg-[#F6EBE4] text-[#2B1B17]'
               }`}
             >
               {cat.name}
@@ -98,7 +98,7 @@ export const ShopPage: React.FC = () => {
 
       {/* Occasion */}
       <div>
-        <p className="text-xs uppercase tracking-wider font-semibold text-[#57534E] mb-2.5">
+        <p className="text-xs uppercase tracking-wider font-semibold text-[#6B534B] mb-2.5">
           Occasion
         </p>
         <div className="space-y-1.5">
@@ -108,7 +108,7 @@ export const ShopPage: React.FC = () => {
             className={`w-full text-left px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
               selectedOccasion === 'all'
                 ? 'bg-[#5B1424] text-white'
-                : 'hover:bg-[#F3ECE2] text-[#0B2240]'
+                : 'hover:bg-[#F6EBE4] text-[#2B1B17]'
             }`}
           >
             All Occasions
@@ -121,7 +121,7 @@ export const ShopPage: React.FC = () => {
               className={`w-full text-left px-3 py-2 rounded-xl text-xs font-medium transition-colors cursor-pointer ${
                 selectedOccasion === card.occasion
                   ? 'bg-[#5B1424] text-white'
-                  : 'hover:bg-[#F3ECE2] text-[#0B2240]'
+                  : 'hover:bg-[#F6EBE4] text-[#2B1B17]'
               }`}
             >
               {card.occasion}
@@ -133,8 +133,8 @@ export const ShopPage: React.FC = () => {
       {/* Budget Slider */}
       <div>
         <div className="flex items-center justify-between text-xs mb-2">
-          <span className="uppercase tracking-wider font-semibold text-[#57534E]">Max Budget</span>
-          <span className="font-bold text-[#0B2240]">Up to ₹{maxPrice}</span>
+          <span className="uppercase tracking-wider font-semibold text-[#6B534B]">Max Budget</span>
+          <span className="font-bold text-[#2B1B17]">Up to ₹{maxPrice}</span>
         </div>
         <input
           type="range"
@@ -148,8 +148,8 @@ export const ShopPage: React.FC = () => {
       </div>
 
       {/* Custom Solution Promo */}
-      <div className="p-4 rounded-2xl bg-[#0B2240] text-white space-y-2">
-        <p className="text-xs uppercase tracking-wider text-[#E2C27D] font-semibold flex items-center gap-1">
+      <div className="p-4 rounded-2xl bg-[#2B1B17] text-white space-y-2">
+        <p className="text-xs uppercase tracking-wider text-[#F0CFC0] font-semibold flex items-center gap-1">
           <Sparkles className="w-3.5 h-3.5" /> Custom Idea?
         </p>
         <p className="text-xs text-white/85 leading-relaxed">
@@ -157,7 +157,7 @@ export const ShopPage: React.FC = () => {
         </p>
         <Link
           to="/custom-solutions"
-          className="inline-block text-xs font-semibold text-[#E2C27D] underline underline-offset-2 pt-1"
+          className="inline-block text-xs font-semibold text-[#F0CFC0] underline underline-offset-2 pt-1"
         >
           Request Custom Solution →
         </Link>
@@ -168,23 +168,23 @@ export const ShopPage: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       {/* Page Banner */}
-      <div className="mb-8 pb-6 border-b border-[#0B2240]/10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div className="mb-8 pb-6 border-b border-[#2B1B17]/10 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
             PRESENTIQUE Catalog
           </p>
-          <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#0B2240] mt-1">
+          <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#2B1B17] mt-1">
             All Personalised Gifts &amp; Keepsakes
           </h1>
-          <p className="text-sm text-[#57534E] mt-1">
+          <p className="text-sm text-[#6B534B] mt-1">
             Showing {filtered.length} handcrafted {filtered.length === 1 ? 'gift' : 'gifts'} photographed in our studio.
           </p>
         </div>
 
         {/* Search + Sort Controls */}
         <div className="flex flex-wrap items-center gap-2.5">
-          <div className="flex items-center bg-white border border-[#0B2240]/15 rounded-xl px-3 py-2 flex-1 sm:w-56">
-            <Search className="w-4 h-4 text-[#57534E] shrink-0" />
+          <div className="flex items-center bg-white border border-[#2B1B17]/15 rounded-xl px-3 py-2 flex-1 sm:w-56">
+            <Search className="w-4 h-4 text-[#6B534B] shrink-0" />
             <input
               type="search"
               value={query}
@@ -197,7 +197,7 @@ export const ShopPage: React.FC = () => {
           <button
             type="button"
             onClick={() => setMobileFiltersOpen(true)}
-            className="lg:hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#0B2240]/15 bg-white text-xs font-semibold text-[#0B2240]"
+            className="lg:hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#2B1B17]/15 bg-white text-xs font-semibold text-[#2B1B17]"
           >
             <SlidersHorizontal className="w-4 h-4" /> Filters
           </button>
@@ -206,7 +206,7 @@ export const ShopPage: React.FC = () => {
             value={sort}
             onChange={(e) => updateParam('sort', e.target.value)}
             aria-label="Sort gifts"
-            className="px-3.5 py-2 rounded-xl border border-[#0B2240]/15 bg-white text-xs font-semibold text-[#0B2240] outline-none"
+            className="px-3.5 py-2 rounded-xl border border-[#2B1B17]/15 bg-white text-xs font-semibold text-[#2B1B17] outline-none"
           >
             <option value="featured">Sort: Featured</option>
             <option value="price-asc">Price: Low to High</option>
@@ -219,25 +219,25 @@ export const ShopPage: React.FC = () => {
       {/* Main Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         <aside className="hidden lg:block lg:col-span-3">
-          <div className="sticky top-24 p-5 rounded-2xl bg-white border border-[#0B2240]/10 shadow-2xs">
+          <div className="sticky top-24 p-5 rounded-2xl bg-white border border-[#2B1B17]/10 shadow-2xs">
             {FilterPanel}
           </div>
         </aside>
 
         <div className="lg:col-span-9">
           {filtered.length === 0 ? (
-            <div className="text-center py-16 px-6 rounded-3xl bg-white border border-[#0B2240]/10">
-              <h2 className="font-display text-2xl font-bold text-[#0B2240]">
+            <div className="text-center py-16 px-6 rounded-3xl bg-white border border-[#2B1B17]/10">
+              <h2 className="font-display text-2xl font-bold text-[#2B1B17]">
                 No matching gifts found
               </h2>
-              <p className="text-sm text-[#57534E] mt-1">
+              <p className="text-sm text-[#6B534B] mt-1">
                 Try clearing your filters or ask us to craft a custom gift tailored to your exact idea.
               </p>
               <div className="mt-5 flex flex-wrap justify-center gap-3">
                 <button
                   type="button"
                   onClick={clearAll}
-                  className="px-5 py-2.5 rounded-full bg-[#0B2240] text-white text-xs font-semibold cursor-pointer"
+                  className="px-5 py-2.5 rounded-full bg-[#2B1B17] text-white text-xs font-semibold cursor-pointer"
                 >
                   Clear All Filters
                 </button>
@@ -263,15 +263,15 @@ export const ShopPage: React.FC = () => {
       {mobileFiltersOpen && (
         <div className="fixed inset-0 z-50 lg:hidden flex">
           <div
-            className="fixed inset-0 bg-[#0B2240]/50 backdrop-blur-xs"
+            className="fixed inset-0 bg-[#2B1B17]/50 backdrop-blur-xs"
             onClick={() => setMobileFiltersOpen(false)}
           />
-          <div className="relative w-80 max-w-[85vw] bg-[#FFFDF9] h-full p-5 overflow-y-auto z-10 shadow-2xl">
+          <div className="relative w-80 max-w-[85vw] bg-[#FFFCFA] h-full p-5 overflow-y-auto z-10 shadow-2xl">
             <div className="flex justify-end mb-2">
               <button
                 type="button"
                 onClick={() => setMobileFiltersOpen(false)}
-                className="p-1.5 rounded-lg hover:bg-[#F3ECE2]"
+                className="p-1.5 rounded-lg hover:bg-[#F6EBE4]"
                 aria-label="Close filters"
               >
                 <X className="w-5 h-5" />

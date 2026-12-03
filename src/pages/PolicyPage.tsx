@@ -65,14 +65,14 @@ export const PolicyPage: React.FC<PolicyPageProps> = ({ type }) => {
       <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
         PRESENTIQUE Store Policies
       </p>
-      <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#0B2240] mt-1 mb-8">
+      <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#2B1B17] mt-1 mb-8">
         {content.title}
       </h1>
-      <div className="space-y-6 bg-white p-6 sm:p-8 rounded-3xl border border-[#0B2240]/10">
+      <div className="space-y-6 bg-white p-6 sm:p-8 rounded-3xl border border-[#2B1B17]/10">
         {content.sections.map((s) => (
           <section key={s.h} className="space-y-1.5">
-            <h2 className="font-display text-2xl font-bold text-[#0B2240]">{s.h}</h2>
-            <p className="text-sm text-[#57534E] leading-relaxed">{s.p}</p>
+            <h2 className="font-display text-2xl font-bold text-[#2B1B17]">{s.h}</h2>
+            <p className="text-sm text-[#6B534B] leading-relaxed">{s.p}</p>
           </section>
         ))}
       </div>

@@ -41,27 +41,27 @@ export const CartPage: React.FC = () => {
         <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
           Review Your Selection
         </p>
-        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#0B2240] mt-1">
+        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#2B1B17] mt-1">
           Your Gift Bag
         </h1>
       </div>
 
       {cart.length === 0 ? (
-        <div className="text-center py-16 px-6 rounded-3xl bg-white border border-[#0B2240]/10 max-w-xl mx-auto">
-          <div className="w-16 h-16 rounded-2xl bg-[#F3ECE2] flex items-center justify-center mx-auto mb-4">
+        <div className="text-center py-16 px-6 rounded-3xl bg-white border border-[#2B1B17]/10 max-w-xl mx-auto">
+          <div className="w-16 h-16 rounded-2xl bg-[#F6EBE4] flex items-center justify-center mx-auto mb-4">
             <Gift className="w-8 h-8 text-[#5B1424]" />
           </div>
-          <h2 className="font-display text-2xl font-bold text-[#0B2240]">
+          <h2 className="font-display text-2xl font-bold text-[#2B1B17]">
             Your gift bag is empty
           </h2>
-          <p className="text-sm text-[#57534E] mt-1.5">
+          <p className="text-sm text-[#6B534B] mt-1.5">
             Start exploring our handcrafted hampers, LED photo cubes, frames, and personalized accessories.
           </p>
           <Link
             to="/shop"
-            className="mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#0B2240] text-white text-sm font-semibold"
+            className="mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#2B1B17] text-white text-sm font-semibold"
           >
-            Start Shopping <ArrowRight className="w-4 h-4 text-[#E2C27D]" />
+            Start Shopping <ArrowRight className="w-4 h-4 text-[#F0CFC0]" />
           </Link>
         </div>
       ) : (
@@ -71,11 +71,11 @@ export const CartPage: React.FC = () => {
             {cart.map((item) => (
               <div
                 key={item.cartItemId}
-                className="p-5 rounded-2xl bg-white border border-[#0B2240]/10 shadow-2xs flex flex-col sm:flex-row gap-4"
+                className="p-5 rounded-2xl bg-white border border-[#2B1B17]/10 shadow-2xs flex flex-col sm:flex-row gap-4"
               >
                 <Link
                   to={`/shop/${item.slug}`}
-                  className="w-full sm:w-32 aspect-[4/3] sm:aspect-square rounded-xl overflow-hidden bg-[#F3ECE2] shrink-0"
+                  className="w-full sm:w-32 aspect-[4/3] sm:aspect-square rounded-xl overflow-hidden bg-[#F6EBE4] shrink-0"
                 >
                   <img
                     src={item.image}
@@ -90,16 +90,16 @@ export const CartPage: React.FC = () => {
                       <div>
                         <Link
                           to={`/shop/${item.slug}`}
-                          className="font-display text-xl font-bold text-[#0B2240] hover:text-[#5B1424]"
+                          className="font-display text-xl font-bold text-[#2B1B17] hover:text-[#5B1424]"
                         >
                           {item.name}
                         </Link>
-                        <p className="text-xs text-[#57534E] mt-0.5">{item.variantLabel}</p>
+                        <p className="text-xs text-[#6B534B] mt-0.5">{item.variantLabel}</p>
                       </div>
                       <button
                         type="button"
                         onClick={() => removeFromCart(item.cartItemId)}
-                        className="p-1.5 text-[#57534E] hover:text-[#5B1424] cursor-pointer"
+                        className="p-1.5 text-[#6B534B] hover:text-[#5B1424] cursor-pointer"
                         aria-label="Remove item"
                       >
                         <Trash2 className="w-4 h-4" />
@@ -109,22 +109,22 @@ export const CartPage: React.FC = () => {
                     {(item.personalization.customText ||
                       item.personalization.photoFileName ||
                       item.personalization.giftMessage) && (
-                      <div className="mt-3 p-3 rounded-xl bg-[#FAF6F0] border border-[#C99E48]/35 text-xs space-y-1">
+                      <div className="mt-3 p-3 rounded-xl bg-[#FFF8F4] border border-[#D49B7E]/35 text-xs space-y-1">
                         {item.personalization.customText && (
                           <p>
-                            <strong className="text-[#0B2240]">Custom Print/Engraving:</strong>{' '}
+                            <strong className="text-[#2B1B17]">Custom Print/Engraving:</strong>{' '}
                             {item.personalization.customText}
                           </p>
                         )}
                         {item.personalization.photoFileName && (
                           <p>
-                            <strong className="text-[#0B2240]">Attached Photo:</strong>{' '}
+                            <strong className="text-[#2B1B17]">Attached Photo:</strong>{' '}
                             {item.personalization.photoFileName}
                           </p>
                         )}
                         {item.personalization.giftMessage && (
                           <p>
-                            <strong className="text-[#0B2240]">Card Message:</strong> “
+                            <strong className="text-[#2B1B17]">Card Message:</strong> “
                             {item.personalization.giftMessage}”
                           </p>
                         )}
@@ -132,8 +132,8 @@ export const CartPage: React.FC = () => {
                     )}
                   </div>
 
-                  <div className="mt-4 pt-3 border-t border-[#0B2240]/8 flex flex-wrap items-center justify-between gap-3">
-                    <label className="inline-flex items-center gap-2 text-xs text-[#0B2240] cursor-pointer">
+                  <div className="mt-4 pt-3 border-t border-[#2B1B17]/8 flex flex-wrap items-center justify-between gap-3">
+                    <label className="inline-flex items-center gap-2 text-xs text-[#2B1B17] cursor-pointer">
                       <input
                         type="checkbox"
                         checked={item.personalization.giftWrap}
@@ -144,11 +144,11 @@ export const CartPage: React.FC = () => {
                     </label>
 
                     <div className="flex items-center gap-4 ml-auto">
-                      <div className="inline-flex items-center border border-[#0B2240]/15 rounded-lg bg-[#FAF6F0]">
+                      <div className="inline-flex items-center border border-[#2B1B17]/15 rounded-lg bg-[#FFF8F4]">
                         <button
                           type="button"
                           onClick={() => updateCartQuantity(item.cartItemId, -1)}
-                          className="p-1.5 hover:bg-[#F3ECE2] rounded-l-lg cursor-pointer"
+                          className="p-1.5 hover:bg-[#F6EBE4] rounded-l-lg cursor-pointer"
                           aria-label="Decrease quantity"
                         >
                           <Minus className="w-3.5 h-3.5" />
@@ -157,13 +157,13 @@ export const CartPage: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => updateCartQuantity(item.cartItemId, 1)}
-                          className="p-1.5 hover:bg-[#F3ECE2] rounded-r-lg cursor-pointer"
+                          className="p-1.5 hover:bg-[#F6EBE4] rounded-r-lg cursor-pointer"
                           aria-label="Increase quantity"
                         >
                           <Plus className="w-3.5 h-3.5" />
                         </button>
                       </div>
-                      <span className="text-base font-bold text-[#0B2240]">
+                      <span className="text-base font-bold text-[#2B1B17]">
                         {formatINR(item.unitPrice * item.quantity)}
                       </span>
                     </div>
@@ -175,12 +175,12 @@ export const CartPage: React.FC = () => {
 
           {/* Order Summary */}
           <aside className="lg:col-span-4">
-            <div className="sticky top-24 p-6 rounded-3xl bg-white border border-[#0B2240]/12 shadow-sm space-y-5">
-              <h2 className="font-display text-2xl font-bold text-[#0B2240]">Order Summary</h2>
+            <div className="sticky top-24 p-6 rounded-3xl bg-white border border-[#2B1B17]/12 shadow-sm space-y-5">
+              <h2 className="font-display text-2xl font-bold text-[#2B1B17]">Order Summary</h2>
 
               {/* Promo Code */}
               <form onSubmit={handleApplyPromo} className="space-y-2">
-                <label className="text-xs font-semibold text-[#0B2240] flex items-center gap-1.5">
+                <label className="text-xs font-semibold text-[#2B1B17] flex items-center gap-1.5">
                   <Tag className="w-3.5 h-3.5 text-[#5B1424]" /> Have a Promo Code?
                 </label>
                 <div className="flex gap-2">
@@ -189,11 +189,11 @@ export const CartPage: React.FC = () => {
                     value={promoInput}
                     onChange={(e) => setPromoInput(e.target.value)}
                     placeholder="Try PRESENT10 or HAPPY15"
-                    className="flex-1 px-3 py-2 rounded-xl border border-[#0B2240]/15 text-xs outline-none uppercase"
+                    className="flex-1 px-3 py-2 rounded-xl border border-[#2B1B17]/15 text-xs outline-none uppercase"
                   />
                   <button
                     type="submit"
-                    className="px-4 py-2 rounded-xl bg-[#0B2240] text-white text-xs font-semibold cursor-pointer"
+                    className="px-4 py-2 rounded-xl bg-[#2B1B17] text-white text-xs font-semibold cursor-pointer"
                   >
                     Apply
                   </button>
@@ -216,13 +216,13 @@ export const CartPage: React.FC = () => {
                 )}
               </form>
 
-              <div className="space-y-2.5 text-sm border-t border-[#0B2240]/10 pt-4">
-                <div className="flex justify-between text-[#57534E]">
+              <div className="space-y-2.5 text-sm border-t border-[#2B1B17]/10 pt-4">
+                <div className="flex justify-between text-[#6B534B]">
                   <span>Gift Subtotal</span>
                   <span>{formatINR(cartSubtotal)}</span>
                 </div>
                 {giftWrapTotal > 0 && (
-                  <div className="flex justify-between text-[#57534E]">
+                  <div className="flex justify-between text-[#6B534B]">
                     <span>Luxury Gift Wrapping</span>
                     <span>{formatINR(giftWrapTotal)}</span>
                   </div>
@@ -233,7 +233,7 @@ export const CartPage: React.FC = () => {
                     <span>−{formatINR(discountAmount)}</span>
                   </div>
                 )}
-                <div className="flex justify-between text-[#57534E]">
+                <div className="flex justify-between text-[#6B534B]">
                   <span>Standard Shipping</span>
                   <span>
                     {shippingFee === 0 ? (
@@ -243,7 +243,7 @@ export const CartPage: React.FC = () => {
                     )}
                   </span>
                 </div>
-                <div className="flex justify-between font-bold text-lg text-[#0B2240] pt-3 border-t border-[#0B2240]/10">
+                <div className="flex justify-between font-bold text-lg text-[#2B1B17] pt-3 border-t border-[#2B1B17]/10">
                   <span>Total</span>
                   <span>{formatINR(total)}</span>
                 </div>
@@ -251,9 +251,9 @@ export const CartPage: React.FC = () => {
 
               <Link
                 to="/checkout"
-                className="w-full py-3.5 rounded-full bg-[#0B2240] text-white text-sm font-semibold hover:bg-[#15345C] flex items-center justify-center gap-2 shadow-md transition-colors"
+                className="w-full py-3.5 rounded-full bg-[#2B1B17] text-white text-sm font-semibold hover:bg-[#442A24] flex items-center justify-center gap-2 shadow-md transition-colors"
               >
-                Proceed to Checkout <ArrowRight className="w-4 h-4 text-[#E2C27D]" />
+                Proceed to Checkout <ArrowRight className="w-4 h-4 text-[#F0CFC0]" />
               </Link>
               <Link
                 to="/shop"
