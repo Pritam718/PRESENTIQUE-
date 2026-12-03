@@ -8,6 +8,7 @@ import {
   Smartphone,
   Truck,
 } from 'lucide-react';
+import { PromoCodeBox } from '../components/shop/PromoCodeBox';
 import { useStore } from '../context/StoreContext';
 import { BUSINESS_INFO } from '../data/content';
 import type { OrderRecord } from '../types';
@@ -415,7 +416,12 @@ export const CheckoutPage: React.FC = () => {
               ))}
             </div>
 
-            <div className="space-y-2 text-sm pt-2">
+            {/* Coupon Code Box */}
+            <div className="pt-2 border-t border-[#2B1B17]/10">
+              <PromoCodeBox />
+            </div>
+
+            <div className="space-y-2 text-sm pt-2 border-t border-[#2B1B17]/10">
               <div className="flex justify-between text-[#6B534B]">
                 <span>Subtotal</span>
                 <span>{formatINR(cartSubtotal)}</span>

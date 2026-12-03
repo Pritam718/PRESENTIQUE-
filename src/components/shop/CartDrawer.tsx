@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Gift, Minus, Plus, ShoppingBag, Trash2, X } from 'lucide-react';
+import { PromoCodeBox } from './PromoCodeBox';
 import { useStore } from '../../context/StoreContext';
 import { BUSINESS_INFO } from '../../data/content';
 import { formatINR } from '../../utils/format';
@@ -194,7 +195,8 @@ export const CartDrawer: React.FC = () => {
         {/* Footer Summary */}
         {cart.length > 0 && (
           <div className="p-5 border-t border-[#2B1B17]/10 bg-[#FFF8F4] space-y-3">
-            <div className="space-y-1 text-sm">
+            <PromoCodeBox compact />
+            <div className="space-y-1 text-sm pt-2 border-t border-[#2B1B17]/10">
               <div className="flex justify-between text-[#6B534B]">
                 <span>Subtotal</span>
                 <span>{formatINR(cartSubtotal)}</span>

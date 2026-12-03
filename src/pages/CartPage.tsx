@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Gift, Minus, Plus, Tag, Trash2, X } from 'lucide-react';
+import { ArrowRight, Gift, Minus, Plus, Trash2 } from 'lucide-react';
+import { PromoCodeBox } from '../components/shop/PromoCodeBox';
 import { useStore } from '../context/StoreContext';
 import { BUSINESS_INFO } from '../data/content';
 import { formatINR } from '../utils/format';
@@ -15,25 +16,13 @@ export const CartPage: React.FC = () => {
     updateCartQuantity,
     removeFromCart,
     toggleGiftWrapOnItem,
-    applyPromoCode,
-    clearPromoCode,
   } = useStore();
-
-  const [promoInput, setPromoInput] = useState('');
-  const [promoFeedback, setPromoFeedback] = useState<{ ok: boolean; message: string } | null>(null);
 
   const shippingFee =
     cartSubtotal === 0 || cartSubtotal >= BUSINESS_INFO.freeShippingThreshold
       ? 0
       : BUSINESS_INFO.standardShippingFee;
   const total = Math.max(0, cartSubtotal + giftWrapTotal - discountAmount + shippingFee);
-
-  const handleApplyPromo = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!promoInput.trim()) return;
-    const res = applyPromoCode(promoInput);
-    setPromoFeedback(res);
-  };
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
@@ -179,42 +168,7 @@ export const CartPage: React.FC = () => {
               <h2 className="font-display text-2xl font-bold text-[#2B1B17]">Order Summary</h2>
 
               {/* Promo Code */}
-              <form onSubmit={handleApplyPromo} className="space-y-2">
-                <label className="text-xs font-semibold text-[#2B1B17] flex items-center gap-1.5">
-                  <Tag className="w-3.5 h-3.5 text-[#5B1424]" /> Have a Promo Code?
-                </label>
-                <div className="flex gap-2">
-                  <input
-                    type="text"
-                    value={promoInput}
-                    onChange={(e) => setPromoInput(e.target.value)}
-                    placeholder="Try PRESENT10 or HAPPY15"
-                    className="flex-1 px-3 py-2 rounded-xl border border-[#2B1B17]/15 text-xs outline-none uppercase"
-                  />
-                  <button
-                    type="submit"
-                    className="px-4 py-2 rounded-xl bg-[#2B1B17] text-white text-xs font-semibold cursor-pointer"
-                  >
-                    Apply
-                  </button>
-                </div>
-                {promoCode && (
-                  <div className="flex items-center justify-between text-xs bg-emerald-50 text-emerald-800 px-3 py-1.5 rounded-lg">
-                    <span>Applied: {promoCode}</span>
-                    <button
-                      type="button"
-                      onClick={clearPromoCode}
-                      className="hover:text-emerald-950 cursor-pointer"
-                      aria-label="Remove promo"
-                    >
-                      <X className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                )}
-                {promoFeedback && !promoFeedback.ok && (
-                  <p className="text-xs text-[#5B1424]">{promoFeedback.message}</p>
-                )}
-              </form>
+              <PromoCodeBox />
 
               <div className="space-y-2.5 text-sm border-t border-[#2B1B17]/10 pt-4">
                 <div className="flex justify-between text-[#6B534B]">
