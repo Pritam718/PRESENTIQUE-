@@ -74,7 +74,7 @@ export const CartPage: React.FC = () => {
                 className="p-5 rounded-2xl bg-white border border-[#0B2240]/10 shadow-2xs flex flex-col sm:flex-row gap-4"
               >
                 <Link
-                  to={`/product/${item.slug}`}
+                  to={`/shop/${item.slug}`}
                   className="w-full sm:w-32 aspect-[4/3] sm:aspect-square rounded-xl overflow-hidden bg-[#F3ECE2] shrink-0"
                 >
                   <img
@@ -89,7 +89,7 @@ export const CartPage: React.FC = () => {
                     <div className="flex items-start justify-between gap-3">
                       <div>
                         <Link
-                          to={`/product/${item.slug}`}
+                          to={`/shop/${item.slug}`}
                           className="font-display text-xl font-bold text-[#0B2240] hover:text-[#5B1424]"
                         >
                           {item.name}

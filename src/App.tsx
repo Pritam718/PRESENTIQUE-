@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { ToastBanner } from './components/common/ToastBanner';
+import { WelcomeOfferModal } from './components/common/WelcomeOfferModal';
 import { Footer } from './components/layout/Footer';
 import { Header } from './components/layout/Header';
 import { MobileBottomNav } from './components/layout/MobileBottomNav';
@@ -27,6 +28,11 @@ const ScrollToTop: React.FC = () => {
   return null;
 };
 
+const LegacyProductRedirect: React.FC = () => {
+  const { slug } = useParams<{ slug: string }>();
+  return <Navigate to={slug ? `/shop/${slug}` : '/shop'} replace />;
+};
+
 export function App() {
   return (
     <BrowserRouter>
@@ -38,7 +44,8 @@ export function App() {
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/shop" element={<ShopPage />} />
-              <Route path="/product/:slug" element={<ProductDetailPage />} />
+              <Route path="/shop/:slug" element={<ProductDetailPage />} />
+              <Route path="/product/:slug" element={<LegacyProductRedirect />} />
               <Route path="/collections" element={<CollectionsPage />} />
               <Route path="/custom-solutions" element={<CustomSolutionsPage />} />
               <Route path="/wishlist" element={<WishlistPage />} />
@@ -56,6 +63,7 @@ export function App() {
           <Footer />
           <MobileBottomNav />
           <CartDrawer />
+          <WelcomeOfferModal />
           <ToastBanner />
         </div>
       </StoreProvider>

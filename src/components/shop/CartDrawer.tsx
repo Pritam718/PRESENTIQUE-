@@ -99,7 +99,7 @@ export const CartDrawer: React.FC = () => {
               >
                 <div className="flex gap-3">
                   <Link
-                    to={`/product/${item.slug}`}
+                    to={`/shop/${item.slug}`}
                     onClick={closeCart}
                     className="w-20 h-20 rounded-xl overflow-hidden bg-[#F3ECE2] shrink-0"
                   >
@@ -112,7 +112,7 @@ export const CartDrawer: React.FC = () => {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-start justify-between gap-2">
                       <Link
-                        to={`/product/${item.slug}`}
+                        to={`/shop/${item.slug}`}
                         onClick={closeCart}
                         className="text-sm font-semibold text-[#0B2240] hover:text-[#5B1424] line-clamp-1"
                       >

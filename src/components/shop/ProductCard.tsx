@@ -20,7 +20,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
     <article className="group bg-white rounded-2xl border border-[#0B2240]/10 overflow-hidden shadow-2xs hover:shadow-xl hover:border-[#C99E48]/50 transition-all duration-300 flex flex-col">
       {/* Real Photograph Container */}
       <div className="relative aspect-[4/3] overflow-hidden bg-[#F3ECE2]">
-        <Link to={`/product/${product.slug}`} className="block w-full h-full">
+        <Link to={`/shop/${product.slug}`} className="block w-full h-full">
           <img
             src={product.image}
             alt={product.name}
@@ -78,7 +78,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           </span>
         </div>
 
-        <Link to={`/product/${product.slug}`} className="block">
+        <Link to={`/shop/${product.slug}`} className="block">
           <h3 className="font-display text-xl font-bold text-[#0B2240] group-hover:text-[#5B1424] transition-colors leading-snug line-clamp-2">
             {product.name}
           </h3>
@@ -105,7 +105,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         {/* Actions */}
         <div className="mt-3.5 grid grid-cols-2 gap-2">
           <Link
-            to={`/product/${product.slug}`}
+            to={`/shop/${product.slug}`}
             className="text-center py-2.5 px-3 rounded-xl border border-[#0B2240]/20 text-xs font-semibold text-[#0B2240] hover:bg-[#FAF6F0] transition-colors"
           >
             Personalize
