@@ -13,7 +13,6 @@ import {
   PackageCheck,
   Palette,
   Quote,
-  ShieldCheck,
   Sparkles,
   Star,
   Truck,
