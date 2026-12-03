@@ -82,9 +82,9 @@ export const Header: React.FC = () => {
                   className="w-full h-full object-contain p-0.5 group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
-              <div className="leading-tight truncate">
-                <span className="font-display text-lg sm:text-xl md:text-2xl font-bold tracking-wide text-[#2B1B17] block truncate">
-                  PRESENTIQUE<sup className="text-[9px] font-sans ml-0.5">™</sup>
+              <div className="leading-tight min-w-0">
+                <span className="font-display text-[15px] sm:text-xl md:text-2xl font-bold tracking-wide text-[#2B1B17] block whitespace-nowrap">
+                  PRESENTIQUE<sup className="text-[8px] font-sans ml-0.5">™</sup>
                 </span>
                 <span className="hidden sm:block text-[10px] tracking-[0.2em] uppercase text-[#5B1424] font-semibold">
                   Gifts • Prints • More

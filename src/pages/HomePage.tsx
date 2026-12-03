@@ -152,18 +152,18 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Trust Strip */}
-            <div className="pt-5 grid grid-cols-3 gap-4 border-t border-white/15 max-w-lg">
+            <div className="pt-5 grid grid-cols-3 gap-3 sm:gap-4 border-t border-white/15 max-w-lg">
               <div>
-                <p className="font-display text-2xl sm:text-3xl font-bold text-[#F0CFC0]">4.9 ★</p>
-                <p className="text-xs text-[#FFF8F4]/75">Loved across India</p>
+                <p className="font-display text-xl sm:text-3xl font-bold text-[#F0CFC0] whitespace-nowrap">4.9 ★</p>
+                <p className="text-[11px] sm:text-xs text-[#FFF8F4]/75">Loved across India</p>
               </div>
               <div>
-                <p className="font-display text-2xl sm:text-3xl font-bold text-white">24–48h</p>
-                <p className="text-xs text-[#FFF8F4]/75">Studio dispatch</p>
+                <p className="font-display text-xl sm:text-3xl font-bold text-white whitespace-nowrap">24–48h</p>
+                <p className="text-[11px] sm:text-xs text-[#FFF8F4]/75">Studio dispatch</p>
               </div>
               <div>
-                <p className="font-display text-2xl sm:text-3xl font-bold text-white">1–5,000+</p>
-                <p className="text-xs text-[#FFF8F4]/75">Single &amp; bulk kits</p>
+                <p className="font-display text-xl sm:text-3xl font-bold text-white whitespace-nowrap">1–5,000+</p>
+                <p className="text-[11px] sm:text-xs text-[#FFF8F4]/75">Single &amp; bulk kits</p>
               </div>
             </div>
           </div>

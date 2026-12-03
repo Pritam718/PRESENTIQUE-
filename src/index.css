@@ -6,13 +6,13 @@
   --font-script: "Dancing Script", cursive;
 
   --color-navy: #2B1B17;
-  --color-navy-light: #442A24;
+  --color-navy-light: #432B25;
   --color-burgundy: #5B1424;
   --color-burgundy-light: #7A1E33;
   --color-gold: #D49B7E;
-  --color-gold-light: #F0CFC0;
+  --color-gold-light: #F0CCB8;
   --color-ivory: #FFF8F4;
-  --color-linen: #F6EBE4;
+  --color-linen: #F7ECE6;
   --color-ink: #2B1B17;
   --color-muted: #6B534B;
 }
@@ -113,7 +113,7 @@
 }
 
 .btn-gold-shimmer {
-  background: linear-gradient(110deg, #D49B7E 0%, #F0CFC0 45%, #D49B7E 70%, #BE7F61 100%);
+  background: linear-gradient(110deg, #D49B7E 0%, #F4D2BE 45%, #D49B7E 70%, #BC7E60 100%);
   background-size: 200% auto;
   animation: shimmerSweep 4.5s linear infinite;
 }
