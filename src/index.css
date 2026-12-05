@@ -87,8 +87,67 @@
   100% { background-position: 200% center; }
 }
 
+@keyframes orbDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(18px, -14px, 0) scale(1.06); }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heartPop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.32); }
+  75% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+
+@keyframes sparkleTwinkle {
+  0%, 100% { opacity: 0.75; transform: scale(1) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.16) rotate(12deg); }
+}
+
 .animate-float-slow {
   animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-orb-drift {
+  animation: orbDrift 11s ease-in-out infinite;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-heart-pop {
+  animation: heartPop 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-sparkle {
+  animation: sparkleTwinkle 3.2s ease-in-out infinite;
 }
 
 .animate-marquee {
@@ -102,7 +161,7 @@
 }
 
 .animate-fade-up {
-  animation: fadeSlideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .animate-pop-in {
@@ -131,6 +190,38 @@
   transform: scale(0.97);
 }
 
+/* Luxury diagonal light sheen across product & showcase cards on hover */
+.card-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(255, 248, 244, 0.04) 35%,
+    rgba(255, 248, 244, 0.32) 50%,
+    rgba(255, 248, 244, 0.04) 65%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: left 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.group:hover .card-shine::after,
+.card-shine:hover::after {
+  left: 145%;
+}
+
 .editorial-highlight {
   position: relative;
   display: inline-block;
@@ -151,6 +242,11 @@
 
 @media (prefers-reduced-motion: reduce) {
   .animate-float-slow,
+  .animate-orb-drift,
+  .animate-slide-in-right,
+  .animate-slide-in-left,
+  .animate-heart-pop,
+  .animate-sparkle,
   .animate-marquee,
   .animate-fade-up,
   .animate-pop-in,
@@ -158,6 +254,9 @@
   .animate-progress-35,
   .btn-gold-shimmer {
     animation: none !important;
+  }
+  .card-shine::after {
+    display: none !important;
   }
 }
 

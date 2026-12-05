@@ -73,8 +73,8 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
           isCenter ? 'justify-center' : 'justify-start'
         }`}
       >
-        <span className="w-5 h-px bg-[#D49B7E]" aria-hidden="true" />
-        {icon}
+        <span className="w-5 h-px bg-[#D49B7E] transition-all duration-500" aria-hidden="true" />
+        {icon && <span className="animate-sparkle inline-flex">{icon}</span>}
         <span
           className={`text-[11px] uppercase tracking-[0.22em] font-semibold ${
             isDark ? 'text-[#F0CFC0]' : 'text-[#5B1424]'

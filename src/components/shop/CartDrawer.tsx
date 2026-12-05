@@ -34,7 +34,7 @@ export const CartDrawer: React.FC = () => {
         aria-hidden="true"
       />
       <aside
-        className="relative w-full max-w-md bg-[#FFFCFA] h-full shadow-2xl flex flex-col z-10"
+        className="animate-slide-in-right relative w-full max-w-md bg-[#FFFCFA] h-full shadow-2xl flex flex-col z-10"
         role="dialog"
         aria-label="Your Gift Bag"
       >

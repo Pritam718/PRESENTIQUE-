@@ -209,7 +209,7 @@ export const Header: React.FC = () => {
             className="fixed inset-0 bg-[#2B1B17]/50 backdrop-blur-xs"
             onClick={() => setMobileMenuOpen(false)}
           />
-          <aside className="relative w-80 max-w-[85vw] bg-[#FFFCFA] h-full shadow-2xl flex flex-col overflow-y-auto z-10">
+          <aside className="animate-slide-in-left relative w-80 max-w-[85vw] bg-[#FFFCFA] h-full shadow-2xl flex flex-col overflow-y-auto z-10">
             <div className="p-5 border-b border-[#2B1B17]/10 flex items-center justify-between bg-[#FFF8F4]">
               <div className="flex items-center gap-2.5">
                 <img

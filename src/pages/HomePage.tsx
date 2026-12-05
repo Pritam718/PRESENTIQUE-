@@ -107,8 +107,8 @@ export const HomePage: React.FC = () => {
       {/* 1. DRAMATIC EDITORIAL HERO SECTION WITH AUTOMATIC CAROUSEL */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#2B1B17] via-[#421A22] to-[#5B1424] text-[#FFF8F4] border-b border-[#D49B7E]/40">
         {/* Ambient Glowing Radial Accents & Subtle Editorial Texture */}
-        <div className="pointer-events-none absolute -top-28 -right-24 w-[28rem] h-[28rem] rounded-full bg-[#D49B7E]/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-28 -left-24 w-96 h-96 rounded-full bg-[#7A1E33]/35 blur-3xl" />
+        <div className="pointer-events-none absolute -top-28 -right-24 w-[28rem] h-[28rem] rounded-full bg-[#D49B7E]/22 blur-3xl animate-orb-drift" />
+        <div className="pointer-events-none absolute -bottom-28 -left-24 w-96 h-96 rounded-full bg-[#7A1E33]/40 blur-3xl animate-orb-drift [animation-delay:-5s]" />
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 opacity-[0.04]"
@@ -120,13 +120,13 @@ export const HomePage: React.FC = () => {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
           {/* Left Narrative */}
-          <div className="lg:col-span-6 space-y-5 sm:space-y-6 animate-fade-up">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-xs border border-[#D49B7E]/45 text-[11px] sm:text-xs font-semibold text-[#F0CFC0]">
-              <Sparkles className="w-3.5 h-3.5 text-[#F0CFC0] shrink-0" />
+          <div className="lg:col-span-6 space-y-5 sm:space-y-6">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-xs border border-[#D49B7E]/45 text-[11px] sm:text-xs font-semibold text-[#F0CFC0] animate-fade-up">
+              <Sparkles className="w-3.5 h-3.5 text-[#F0CFC0] shrink-0 animate-sparkle" />
               <span>PRESENTIQUE™ Studio • Handcrafted in Delhi NCR</span>
             </div>
 
-            <div className="space-y-1.5 sm:space-y-2">
+            <div className="space-y-1.5 sm:space-y-2 animate-fade-up [animation-delay:90ms]">
               <p className="font-script text-2xl sm:text-4xl text-[#F0CFC0]">
                 Present More Happiness
               </p>
@@ -139,11 +139,11 @@ export const HomePage: React.FC = () => {
               </h1>
             </div>
 
-            <p className="text-sm sm:text-lg text-[#FFF8F4]/85 leading-relaxed max-w-xl">
+            <p className="text-sm sm:text-lg text-[#FFF8F4]/85 leading-relaxed max-w-xl animate-fade-up [animation-delay:170ms]">
               From glowing LED photo cubes and engraved wooden frames to luxury ribboned hampers and branded corporate suites—crafted around the people you cherish.
             </p>
 
-            <div className="flex flex-wrap items-center gap-3 pt-0.5">
+            <div className="flex flex-wrap items-center gap-3 pt-0.5 animate-fade-up [animation-delay:240ms]">
               <Link
                 to="/shop"
                 className="btn-press group inline-flex items-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full btn-gold-shimmer text-[#2B1B17] text-xs sm:text-sm font-bold shadow-[0_10px_28px_rgba(212,155,126,0.35)] hover:shadow-[0_14px_34px_rgba(212,155,126,0.48)]"
@@ -161,7 +161,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Trust Strip */}
-            <div className="pt-4 sm:pt-5 grid grid-cols-3 divide-x divide-white/15 border-t border-white/15 max-w-lg">
+            <div className="pt-4 sm:pt-5 grid grid-cols-3 divide-x divide-white/15 border-t border-white/15 max-w-lg animate-fade-up [animation-delay:310ms]">
               <div className="pr-3 sm:pr-4">
                 <p className="font-display text-lg sm:text-3xl font-bold text-[#F0CFC0] whitespace-nowrap tabular-nums">
                   4.9 ★
@@ -200,8 +200,8 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
 
-            <div className="relative rounded-3xl overflow-hidden border-2 border-[#D49B7E]/65 bg-[#190D0B] shadow-[0_25px_65px_rgba(0,0,0,0.45)]">
-              <div className="aspect-[4/4.3] sm:aspect-[4/3] relative bg-[#2B1B17] overflow-hidden">
+            <div className="group relative rounded-3xl overflow-hidden border-2 border-[#D49B7E]/65 bg-[#190D0B] shadow-[0_25px_65px_rgba(0,0,0,0.45)] animate-fade-up [animation-delay:140ms]">
+              <div className="card-shine aspect-[4/4.3] sm:aspect-[4/3] relative bg-[#2B1B17] overflow-hidden">
                 <img
                   key={currentSlide.image}
                   src={currentSlide.image}
@@ -448,7 +448,7 @@ export const HomePage: React.FC = () => {
                   <Link
                     key={card.occasion}
                     to={`/shop?occasion=${encodeURIComponent(card.occasion)}`}
-                    className="group relative rounded-2xl overflow-hidden aspect-[16/10] border border-[#2B1B17]/12 shadow-sm hover:-translate-y-1 hover:shadow-xl hover:border-[#D49B7E]/70 transition-all duration-300"
+                    className="group card-shine relative rounded-2xl overflow-hidden aspect-[16/10] border border-[#2B1B17]/12 shadow-sm hover:-translate-y-1.5 hover:shadow-xl hover:border-[#D49B7E]/70 transition-all duration-300"
                   >
                     <img
                       src={card.image}
@@ -577,7 +577,7 @@ export const HomePage: React.FC = () => {
                     className="group p-5 rounded-2xl bg-white/[0.04] border border-white/12 hover:border-[#D49B7E]/65 hover:bg-white/[0.07] hover:-translate-y-1 transition-all duration-300"
                   >
                     <div className="flex items-center justify-between mb-3">
-                      <div className="w-9 h-9 rounded-xl bg-[#D49B7E]/20 flex items-center justify-center group-hover:scale-105 transition-transform">
+                      <div className="w-9 h-9 rounded-xl bg-[#D49B7E]/20 flex items-center justify-center group-hover:scale-110 group-hover:rotate-6 transition-transform duration-300">
                         <item.icon className="w-4 h-4 text-[#F0CFC0]" />
                       </div>
                       <span className="font-display text-xl font-bold text-[#D49B7E]/75">

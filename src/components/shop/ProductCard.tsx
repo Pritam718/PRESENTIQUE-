@@ -19,7 +19,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   return (
     <article className="group h-full bg-white rounded-2xl border border-[#2B1B17]/10 overflow-hidden shadow-[0_4px_20px_rgba(43,27,23,0.04)] hover:-translate-y-1.5 hover:shadow-[0_20px_44px_rgba(43,27,23,0.12)] hover:border-[#D49B7E]/80 transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] flex flex-col">
       {/* Real Photograph Container */}
-      <div className="relative aspect-[4/3] overflow-hidden bg-[#F6EBE4]">
+      <div className="card-shine relative aspect-[4/3] overflow-hidden bg-[#F6EBE4]">
         <Link to={`/shop/${product.slug}`} className="block w-full h-full">
           <img
             src={product.image}
@@ -55,7 +55,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           }`}
           aria-label={saved ? 'Remove from wishlist' : 'Save to wishlist'}
         >
-          <Heart className={`w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform ${saved ? 'fill-current scale-110' : ''}`} />
+          <Heart className={`w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform ${saved ? 'fill-current animate-heart-pop' : ''}`} />
         </button>
 
         {/* Personalizable Tag */}
