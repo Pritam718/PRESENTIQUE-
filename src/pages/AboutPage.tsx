@@ -1,19 +1,20 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Heart, MapPin, ShieldCheck, Sparkles } from 'lucide-react';
+import { SectionHeading } from '../components/common/SectionHeading';
 import { BUSINESS_INFO } from '../data/content';
 
 export const AboutPage: React.FC = () => {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-14">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-14 space-y-10 sm:space-y-12">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 items-center">
         <div className="lg:col-span-6 space-y-5">
-          <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
-            Our Story &amp; Studio
-          </p>
-          <h1 className="font-display text-4xl sm:text-5xl font-bold text-[#2B1B17] leading-tight">
-            Present More Happiness, One Memory at a Time.
-          </h1>
+          <SectionHeading
+            eyebrow="Our Story & Studio"
+            title="Present More Happiness, One Memory at a Time."
+            accentWord="Happiness,"
+            as="h1"
+          />
           <p className="text-sm sm:text-base text-[#6B534B] leading-relaxed">
             Born in Delhi, <strong>PRESENTIQUE™ (Gifts • Prints • More)</strong> started with a simple belief: a gift should never feel mass-produced or forgettable. Whether it is a glowing acrylic photo cube on a bedside table, a pressed floral frame on a living room shelf, or an engraved corporate kit welcoming a new teammate, we craft keepsakes meant to stay.
           </p>

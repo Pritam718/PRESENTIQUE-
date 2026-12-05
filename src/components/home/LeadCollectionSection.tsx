@@ -9,6 +9,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useStore } from '../../context/StoreContext';
+import { SectionHeading } from '../common/SectionHeading';
 import { BUSINESS_INFO } from '../../data/content';
 import type { CustomSolutionInquiry } from '../../types';
 
@@ -51,7 +52,7 @@ export const LeadCollectionSection: React.FC = () => {
   return (
     <section
       id="lead-collection"
-      className="py-16 sm:py-20 bg-gradient-to-b from-[#FFF8F4] to-[#F6EBE4] border-t border-[#2B1B17]/10"
+      className="py-10 sm:py-14 bg-gradient-to-b from-[#FFF8F4] to-[#F6EBE4] border-t border-[#2B1B17]/10"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-3xl bg-[#2B1B17] text-[#FFF8F4] overflow-hidden shadow-2xl border border-[#D49B7E]/40 grid grid-cols-1 lg:grid-cols-12">
@@ -148,14 +149,12 @@ export const LeadCollectionSection: React.FC = () => {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
-                <div>
-                  <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
-                    Quick Callback &amp; Gift Consultation
-                  </p>
-                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#2B1B17] mt-1">
-                    Tell Us Who You Are Gifting
-                  </h3>
-                </div>
+                <SectionHeading
+                  eyebrow="Quick Callback & Gift Consultation"
+                  title="Tell Us Who You Are Gifting"
+                  accentWord="Gifting"
+                  as="h3"
+                />
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
@@ -262,7 +261,7 @@ export const LeadCollectionSection: React.FC = () => {
 
                 <button
                   type="submit"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#5B1424] text-white text-sm font-semibold hover:bg-[#7A1E33] shadow-lg cursor-pointer transition-all"
+                  className="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#5B1424] text-white text-sm font-semibold hover:bg-[#7A1E33] shadow-lg cursor-pointer"
                 >
                   <Send className="w-4 h-4 text-[#F0CFC0]" />
                   Get My Custom Gift Plan

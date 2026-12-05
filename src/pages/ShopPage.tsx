@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Search, SlidersHorizontal, Sparkles, X } from 'lucide-react';
 import { ProductCard } from '../components/shop/ProductCard';
+import { SectionHeading } from '../components/common/SectionHeading';
 import { CATEGORY_ITEMS, OCCASION_CARDS } from '../data/content';
 import { PRODUCTS } from '../data/products';
 
@@ -169,17 +170,13 @@ export const ShopPage: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       {/* Page Banner */}
       <div className="mb-8 pb-6 border-b border-[#2B1B17]/10 flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div>
-          <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
-            PRESENTIQUE Catalog
-          </p>
-          <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#2B1B17] mt-1">
-            All Personalised Gifts &amp; Keepsakes
-          </h1>
-          <p className="text-sm text-[#6B534B] mt-1">
-            Showing {filtered.length} handcrafted {filtered.length === 1 ? 'gift' : 'gifts'} photographed in our studio.
-          </p>
-        </div>
+        <SectionHeading
+          eyebrow="PRESENTIQUE Catalog"
+          title="All Personalised Gifts & Keepsakes"
+          accentWord="Personalised Gifts"
+          subtitle={`Showing ${filtered.length} handcrafted ${filtered.length === 1 ? 'gift' : 'gifts'} photographed in our studio.`}
+          as="h1"
+        />
 
         {/* Search + Sort Controls */}
         <div className="flex flex-wrap items-center gap-2.5">

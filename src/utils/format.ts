@@ -28,7 +28,7 @@ export function estimateDeliveryByPin(pin: string): {
     return {
       valid: true,
       message: `Express dispatch from Mahavir Enclave, Delhi to ${cleaned}.`,
-      eta: '1–2 business days (Delhi NCR Priority)',
+      eta: '1–2 business days • Delhi NCR Priority',
     };
   }
   if (['1', '2', '3', '4', '5', '6', '7', '8'].includes(cleaned[0])) {

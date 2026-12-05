@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, Clock, Mail, MapPin, Send } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
+import { SectionHeading } from '../components/common/SectionHeading';
 import { BUSINESS_INFO } from '../data/content';
 
 export const ContactPage: React.FC = () => {
@@ -19,17 +20,15 @@ export const ContactPage: React.FC = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-      <div className="max-w-2xl mb-10">
-        <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424]">
-          Get in Touch
-        </p>
-        <h1 className="font-display text-4xl sm:text-5xl font-bold text-[#2B1B17] mt-1">
-          We Would Love to Hear From You
-        </h1>
-        <p className="text-sm sm:text-base text-[#6B534B] mt-2">
-          Questions about photo resolution, urgent Delhi NCR dispatch, or custom gifting? Reach our studio directly.
-        </p>
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-14">
+      <div className="max-w-2xl mb-8">
+        <SectionHeading
+          eyebrow="Get in Touch"
+          title="We Would Love to Hear From You"
+          accentWord="Hear From You"
+          subtitle="Questions about photo resolution, urgent Delhi NCR dispatch, or custom gifting? Reach our studio directly."
+          as="h1"
+        />
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">

@@ -28,9 +28,9 @@ export const Header: React.FC = () => {
   };
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
-    `text-sm font-medium tracking-wide transition-colors ${
+    `relative text-sm font-medium tracking-wide transition-colors py-1 ${
       isActive
-        ? 'text-[#5B1424] font-semibold'
+        ? 'text-[#5B1424] font-semibold after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:rounded-full after:bg-[#D49B7E]'
         : 'text-[#2B1B17]/85 hover:text-[#2B1B17]'
     }`;
 

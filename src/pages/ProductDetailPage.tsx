@@ -16,6 +16,7 @@ import {
   Upload,
 } from 'lucide-react';
 import { ProductCard } from '../components/shop/ProductCard';
+import { SectionHeading } from '../components/common/SectionHeading';
 import { useStore } from '../context/StoreContext';
 import { BUSINESS_INFO } from '../data/content';
 import { PRODUCTS } from '../data/products';
@@ -356,7 +357,7 @@ export const ProductDetailPage: React.FC = () => {
             <button
               type="button"
               onClick={handleAdd}
-              className="flex-1 min-w-[200px] py-3.5 px-6 rounded-full bg-[#2B1B17] text-white text-sm font-semibold hover:bg-[#442A24] shadow-md flex items-center justify-center gap-2 cursor-pointer transition-all"
+              className="btn-press flex-1 min-w-[200px] py-3.5 px-6 rounded-full bg-[#2B1B17] text-white text-sm font-semibold hover:bg-[#442A24] shadow-md flex items-center justify-center gap-2 cursor-pointer"
             >
               <ShoppingBag className="w-4 h-4 text-[#F0CFC0]" />
               Add to Gift Bag — {formatINR(activeVariant.price * quantity)}
@@ -365,7 +366,7 @@ export const ProductDetailPage: React.FC = () => {
             <button
               type="button"
               onClick={() => toggleWishlist(product.id)}
-              className={`p-3.5 rounded-full border transition-colors cursor-pointer ${
+              className={`btn-press p-3.5 rounded-full border cursor-pointer ${
                 saved
                   ? 'bg-[#5B1424] border-[#5B1424] text-white'
                   : 'border-[#2B1B17]/20 bg-white text-[#2B1B17] hover:bg-[#FFF8F4]'
@@ -421,18 +422,18 @@ export const ProductDetailPage: React.FC = () => {
       </div>
 
       {/* Details / Specifications / Reviews Tabs */}
-      <div className="mt-14 pt-10 border-t border-[#2B1B17]/10">
-        <div className="flex gap-3 border-b border-[#2B1B17]/10 mb-6">
+      <div className="mt-12 pt-8 border-t border-[#2B1B17]/10">
+        <div className="flex items-end gap-5 sm:gap-7 border-b border-[#2B1B17]/10 mb-6 overflow-x-auto no-scrollbar">
           {[
             { id: 'story', label: 'Description & Highlights' },
             { id: 'specs', label: 'Specifications' },
-            { id: 'reviews', label: `Customer Reviews (${productReviews.length})` },
+            { id: 'reviews', label: `Reviews (${productReviews.length})` },
           ].map((tab) => (
             <button
               key={tab.id}
               type="button"
               onClick={() => setActiveTab(tab.id as typeof activeTab)}
-              className={`pb-3 px-2 text-sm font-semibold border-b-2 transition-colors cursor-pointer ${
+              className={`pb-3 px-0.5 text-xs sm:text-sm font-semibold border-b-2 whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                 activeTab === tab.id
                   ? 'border-[#5B1424] text-[#2B1B17]'
                   : 'border-transparent text-[#6B534B] hover:text-[#2B1B17]'
@@ -556,11 +557,15 @@ export const ProductDetailPage: React.FC = () => {
       </div>
 
       {/* Related Gifts */}
-      <div className="mt-14 pt-10 border-t border-[#2B1B17]/10">
-        <h2 className="font-display text-3xl font-bold text-[#2B1B17] mb-6">
-          You May Also Love Gifting
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="mt-12 pt-9 border-t border-[#2B1B17]/10">
+        <div className="mb-6">
+          <SectionHeading
+            eyebrow="Curated For You"
+            title="You May Also Love Gifting"
+            accentWord="Love Gifting"
+          />
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {related.map((p) => (
             <ProductCard key={p.id} product={p} />
           ))}

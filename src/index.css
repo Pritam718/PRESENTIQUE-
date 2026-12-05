@@ -27,13 +27,18 @@
 
   h1, h2, h3, .font-display {
     font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  .font-script {
+    font-family: var(--font-script);
   }
 }
 
 /* Luxury Animations & Micro-Interactions */
 @keyframes floatSlow {
   0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-7px); }
+  50% { transform: translateY(-6px); }
 }
 
 @keyframes marqueeScroll {
@@ -44,7 +49,7 @@
 @keyframes fadeSlideUp {
   from {
     opacity: 0;
-    transform: translateY(16px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -55,7 +60,7 @@
 @keyframes popScaleIn {
   from {
     opacity: 0;
-    transform: scale(0.94) translateY(10px);
+    transform: scale(0.95) translateY(8px);
   }
   to {
     opacity: 1;
@@ -68,7 +73,7 @@
     transform: scale(1) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.07) translate3d(-1%, -1%, 0);
+    transform: scale(1.06) translate3d(-0.8%, -0.8%, 0);
   }
 }
 
@@ -89,7 +94,7 @@
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: marqueeScroll 36s linear infinite;
+  animation: marqueeScroll 38s linear infinite;
 }
 
 .animate-marquee:hover {
@@ -97,11 +102,11 @@
 }
 
 .animate-fade-up {
-  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: fadeSlideUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .animate-pop-in {
-  animation: popScaleIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: popScaleIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .animate-ken-burns {
@@ -116,6 +121,44 @@
   background: linear-gradient(110deg, #D49B7E 0%, #F4D2BE 45%, #D49B7E 70%, #BC7E60 100%);
   background-size: 200% auto;
   animation: shimmerSweep 4.5s linear infinite;
+}
+
+.btn-press {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease, background-color 200ms ease, border-color 200ms ease;
+}
+
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+.editorial-highlight {
+  position: relative;
+  display: inline-block;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.editorial-highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #D49B7E 0%, #F0CCB8 60%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-marquee,
+  .animate-fade-up,
+  .animate-pop-in,
+  .animate-ken-burns,
+  .animate-progress-35,
+  .btn-gold-shimmer {
+    animation: none !important;
+  }
 }
 
 .no-scrollbar::-webkit-scrollbar {

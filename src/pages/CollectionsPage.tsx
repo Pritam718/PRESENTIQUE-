@@ -1,28 +1,29 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles } from 'lucide-react';
+import { SectionHeading } from '../components/common/SectionHeading';
 import { CATEGORY_ITEMS, OCCASION_CARDS } from '../data/content';
 
 export const CollectionsPage: React.FC = () => {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-14">
-      <div className="max-w-2xl">
-        <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#5B1424] flex items-center gap-1.5">
-          <Sparkles className="w-3.5 h-3.5 text-[#D49B7E]" /> Curated Stories
-        </p>
-        <h1 className="font-display text-4xl sm:text-5xl font-bold text-[#2B1B17] mt-2">
-          Gift Collections
-        </h1>
-        <p className="text-sm sm:text-base text-[#6B534B] mt-2">
-          Explore our studio photography by gift category or the milestone you are celebrating.
-        </p>
-      </div>
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-12 space-y-10 sm:space-y-12">
+      <SectionHeading
+        eyebrow="Curated Stories"
+        title="Gift Collections"
+        accentWord="Collections"
+        subtitle="Explore our studio photography by gift category or the milestone you are celebrating."
+        as="h1"
+        icon={<Sparkles className="w-3.5 h-3.5 text-[#D49B7E]" />}
+      />
 
       {/* Category Collections */}
-      <section className="space-y-6">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#2B1B17]">
-          By Signature Craft
-        </h2>
+      <section className="space-y-5">
+        <SectionHeading
+          eyebrow="Craftsmanship"
+          title="By Signature Craft"
+          accentWord="Signature Craft"
+          as="h2"
+        />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {CATEGORY_ITEMS.map((cat) => (
             <Link
@@ -54,10 +55,13 @@ export const CollectionsPage: React.FC = () => {
       </section>
 
       {/* Occasion Collections */}
-      <section className="space-y-6">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold text-[#2B1B17]">
-          By Occasion &amp; Sentiment
-        </h2>
+      <section className="space-y-5">
+        <SectionHeading
+          eyebrow="Milestones"
+          title="By Occasion & Sentiment"
+          accentWord="Sentiment"
+          as="h2"
+        />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {OCCASION_CARDS.map((card) => (
             <Link

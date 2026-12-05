@@ -11,6 +11,7 @@ import {
   Upload,
 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
+import { SectionHeading } from '../components/common/SectionHeading';
 import { BUSINESS_INFO, CATEGORY_ITEMS } from '../data/content';
 import type { CustomSolutionInquiry } from '../types';
 
@@ -70,18 +71,17 @@ export const CustomSolutionsPage: React.FC = () => {
     `PRESENTIQUE Custom Solution Request (${rec.ticketId})\nType: ${rec.solutionType}\nOccasion: ${rec.occasion}\nQuantity: ${rec.quantityTier}\nBudget: ${rec.budgetPerGift}\nItems: ${rec.selectedCategories.join(', ')}\nNotes: ${rec.customNotes}\nContact: ${rec.contactName} (${rec.phone}, ${rec.email}) | City: ${rec.city} | Target Date: ${rec.targetDate}`;
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-12">
       {/* Header */}
-      <div className="max-w-3xl mb-10">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#5B1424]/10 text-[#5B1424] text-xs font-semibold">
-          <Sparkles className="w-3.5 h-3.5" /> Bespoke &amp; Bulk Customization Studio
-        </div>
-        <h1 className="font-display text-3xl sm:text-5xl font-bold text-[#2B1B17] mt-3 leading-tight">
-          Tell Us What You Imagine — We Will Craft It.
-        </h1>
-        <p className="text-sm sm:text-base text-[#6B534B] mt-3 leading-relaxed">
-          From one-of-a-kind anniversary hampers with handpicked keepsakes to 500+ logo-engraved corporate welcome kits, configure your requirements below and our Delhi studio team will share a custom mockup &amp; quote.
-        </p>
+      <div className="max-w-3xl mb-8">
+        <SectionHeading
+          eyebrow="Bespoke & Bulk Customization Studio"
+          title="Tell Us What You Imagine — We Will Craft It."
+          accentWord="We Will Craft It."
+          subtitle="From one-of-a-kind anniversary hampers with handpicked keepsakes to 500+ logo-engraved corporate welcome kits, configure your requirements below and our Delhi studio team will share a custom mockup & quote."
+          as="h1"
+          icon={<Sparkles className="w-3.5 h-3.5 text-[#5B1424]" />}
+        />
       </div>
 
       {submittedRecord ? (
